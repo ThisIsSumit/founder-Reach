@@ -1,0 +1,24 @@
+# Runs the FoundrReach web app in a container.
+#   cp .env.docker.example .env.docker   # then fill it in
+#   pnpm docker:up                        # = docker compose --env-file .env.docker up --build
+# The database is separate: local Supabase (`pnpm db:start`) or Supabase Cloud.
+services:
+  app:
+    build:
+      context: .
+      args:
+        # Compiled into the browser bundle (public values). Read from .env.docker
+        # via --env-file, so rebuild after changing them.
+        NEXT_PUBLIC_SUPABASE_URL: ${NEXT_PUBLIC_SUPABASE_URL:?set it in .env.docker}
+        NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: ${NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY:?set it in .env.docker}
+        NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-http://localhost:3000}
+    image: foundrreach-app
+    # Runtime settings, including secrets. Never baked into the image.
+    env_file: .env.docker
+    ports:
+      - "${APP_PORT:-3000}:3000"
+    # Lets the container reach services on your machine (local Supabase,
+    # Mailpit, Ollama) at http://host.docker.internal:<port>, on Linux too.
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped

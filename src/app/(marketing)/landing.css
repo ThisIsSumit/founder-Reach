@@ -1375,16 +1375,29 @@ html:has(.lp) {
   color: color-mix(in oklab, var(--foreground) 32%, transparent);
   letter-spacing: -0.02em;
 }
-.lp-sign__caret {
-  width: 2px;
-  height: 1.3em;
-  background: var(--primary);
-  animation: lp-caret 1.1s steps(1) infinite;
+/* The signature line is a real text field: typed like handwriting on the line. */
+.lp-sign__input {
+  flex: 1 1 12rem;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  padding: 0.1rem 0;
+  font: inherit;
+  font-size: clamp(1.25rem, 1rem + 1vw, 1.75rem);
+  letter-spacing: -0.02em;
+  color: var(--foreground);
+  caret-color: var(--primary);
+  border-radius: 4px;
 }
-@keyframes lp-caret {
-  50% {
-    opacity: 0;
-  }
+.lp-sign__input::placeholder {
+  color: color-mix(in oklab, var(--foreground) 32%, transparent);
+}
+.lp-sign__input:focus {
+  outline: none;
+}
+.lp-sign__line:has(.lp-sign__input:focus-visible) {
+  border-bottom-color: var(--primary);
+  box-shadow: 0 1.5px 0 0 var(--primary);
 }
 .lp-sign__note {
   font-size: 0.88rem;
@@ -1503,9 +1516,6 @@ html:has(.lp) {
   .lp-depth {
     transition: none;
     translate: none;
-  }
-  .lp-sign__caret {
-    animation: none;
   }
   .lp-scene__card,
   .lp-chip,

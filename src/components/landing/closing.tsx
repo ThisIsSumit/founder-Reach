@@ -21,21 +21,36 @@ export function Closing({ signedIn }: { signedIn: boolean }) {
           </h2>
           <div className="lp-sign" data-sc-cue="0 1 0 0">
             <p className="lp-sign__off">Best,</p>
-            <div className="lp-sign__line">
-              <span className="lp-sign__name" aria-hidden>
-                <span className="lp-sign__caret" />
-                your name
-              </span>
-              {signedIn ? (
+            {signedIn ? (
+              <div className="lp-sign__line">
+                <span className="lp-sign__name" aria-hidden>
+                  your name
+                </span>
                 <Link href="/dashboard" className="lp-btn lp-btn--primary">
                   Open dashboard
                 </Link>
-              ) : (
-                <Link href="/signup" className="lp-btn lp-btn--primary">
+              </div>
+            ) : (
+              // A plain GET form, so it works before hydration and without JS:
+              // the name rides to /signup?name=… and prefills the sign-up form.
+              <form action="/signup" method="get" className="lp-sign__line">
+                <label htmlFor="lp-sign-name" className="sr-only">
+                  Your name
+                </label>
+                <input
+                  id="lp-sign-name"
+                  name="name"
+                  type="text"
+                  autoComplete="name"
+                  maxLength={120}
+                  placeholder="your name"
+                  className="lp-sign__input"
+                />
+                <button type="submit" className="lp-btn lp-btn--primary">
                   Get started
-                </Link>
-              )}
-            </div>
+                </button>
+              </form>
+            )}
             <p className="lp-sign__note">
               {c.persona.fullName} is a sample. The next email is yours, and it starts with your resume.
               {signedIn ? null : (

@@ -1,0 +1,16 @@
+# Never send secrets or local state into the build context.
+.env*
+!.env.example
+!.env.docker.example
+.git
+node_modules
+.next
+coverage
+playwright-report
+test-results
+*.log
+tsconfig.tsbuildinfo
+# Not needed to build the app.
+scrollcraft
+supabase/.temp
+supabase/.branches

@@ -1,5 +1,6 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
+import { authCookieName, serverSupabaseUrl } from "@/lib/supabase/cookie-name";
 
 const APP_PREFIXES = ["/dashboard", "/discover", "/matches", "/founders", "/compose", "/pipeline", "/profile", "/settings", "/onboarding"];
 const AUTH_PAGES = ["/login", "/signup"];
@@ -12,10 +13,12 @@ const AUTH_PAGES = ["/login", "/signup"];
 export async function proxy(request: NextRequest) {
   let response = NextResponse.next({ request });
 
+  const publicUrl = process.env.NEXT_PUBLIC_SUPABASE_URL!;
   const supabase = createServerClient(
-    process.env.NEXT_PUBLIC_SUPABASE_URL!,
+    serverSupabaseUrl(publicUrl),
     process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY!,
     {
+      cookieOptions: { name: authCookieName(publicUrl) },
       cookies: {
         getAll() {
           return request.cookies.getAll();

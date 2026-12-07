@@ -1,0 +1,51 @@
+Written for: the reviewers of your founding-engineer internship assignment.
+
+---
+
+How many startups did I collect?
+
+I collected 41 real Indian startups and 15 of their founders. The data was researched and verified on 6 December 2026.
+
+They span 13 sectors:
+
+| Sector | Count | Companies |
+|---|---|---|
+| Fintech | 6 | Razorpay, Zerodha, CRED, Groww, Juspay, PhonePe |
+| Consumer | 5 | Swiggy, Zepto, Meesho, Urban Company, Rapido |
+| Edtech | 4 | Physics Wallah, Unacademy, upGrad, Scaler |
+| Healthtech | 3 | Practo, PharmEasy, Qure.ai |
+| Agritech | 3 | Ninjacart, DeHaat, AgroStar |
+| AI | 3 | Sarvam AI, Krutrim, Haptik |
+| Logistics | 3 | Delhivery, Shiprocket, Porter |
+| Climate & EV | 3 | Ather Energy, Yulu, Euler Motors |
+| Spacetech | 3 | Skyroot Aerospace, Pixxel, AgniKul Cosmos |
+| Media & content | 3 | Pocket FM, ShareChat, Pratilipi |
+| Developer tools | 2 | Postman, BrowserStack |
+| Retail tech | 2 | udaan, Dukaan |
+| B2B SaaS | 1 | Whatfix |
+
+Most are based in Bengaluru (21). Others are in Delhi NCR, Mumbai, Pune, Hyderabad and Chennai. Postman is Indian-founded and headquartered in San Francisco.
+
+Separately, the app contains 8 fictional sample startups, clearly labelled "Sample" and hidden by default. They let the demo account show the full outreach flow without contacting real people.
+
+How did I source them?
+
+- Public sources only. Every fact comes from the company's official website or its English Wikipedia article. That's 30 different websites, with Wikipedia used most. I didn't scrape LinkedIn or buy any data.
+- Every fact carries its proof. Each fact is stored with the URL it came from and an exact quote from that page. That covers what the company does, its founding year, headquarters, funding stage and each founder's role.
+- Automatic re-checking. A script (`pnpm catalog:verify`) re-opens every source page and confirms the quote is still there. The import keeps only facts that pass this check.
+- Founders are included only when their identity is verified.That's why there are 15 founders rather than one for every company.
+- Unknown stays unknown.If a source didn't state a company's stage, city or size, that field is left empty rather than guessed. For example, 21 startups have no recorded stage.
+- No guessed emails. :- None of the pages I checked published a founder's personal email, so no emails are stored. The app shows which pages were checked and says that no public email was found.
+
+
+
+I used five criteria:
+
+1. Engineering is central to the product.:- Each company builds technology rather than just selling it. Examples: payment infrastructure (Razorpay, Juspay), developer platforms (Postman, BrowserStack), Indian-language AI (Sarvam AI, Krutrim), medical imaging AI (Qure.ai), and rockets and satellites (Skyroot, AgniKul, Pixxel). That's where an engineer learns the most and has the most impact.
+2. They solve problems specific to India at scale.:- Examples: payments for Indian businesses, farm supply chains (Ninjacart, DeHaat, AgroStar), regional-language content (ShareChat, Pratilipi, Pocket FM), affordable education (Physics Wallah), and electric mobility (Ather, Yulu, Euler). I'd rather work on problems that matter here than on copies of foreign products.
+3. Range across sectors.:-  Different people care about different things. A spread across 13 sectors means the matching engine can find relevant founders for a fintech developer, an ML engineer or an aerospace student, not just one profile.
+4. They're established enough to be well documented.:-Most are at Series B or later, or publicly listed, and based in India's main tech hubs. That gives them a stable footprint and real engineering teams. It also means there is reliable public information about them, so every claim the app makes can be checked.
+5. Their founders can be verified.:- A founder is included only if a public source confirms their name and role. Good outreach depends on knowing exactly who you're writing to.
+
+Choosing well-documented companies was also a product decision. FoundrReach's promise is that every match reason and every sentence in a generated email can be traced back to a source. A smaller catalog that I could fully verify was better than a large one I couldn't.
+

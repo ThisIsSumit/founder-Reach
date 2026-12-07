@@ -12,44 +12,171 @@ Three rules shape the product:
 
 Next.js 16 (App Router), TypeScript, Tailwind CSS v4, shadcn/ui (Radix), Supabase (Postgres, Auth and Storage) and React Hook Form with Zod. The app also uses Recharts for charts, unpdf for PDF text extraction, and Vitest for unit tests.
 
-## Quick start (local)
+## Run it locally
 
-Prerequisites: Node 22+, pnpm 10+, and Docker Desktop (running).
+FoundrReach has two parts:
+
+- **The database**: Supabase (Postgres, Auth, Storage and a local email inbox). Locally it runs in **Docker**, started by the Supabase CLI. You can use a Supabase Cloud project instead; see [Use Supabase Cloud](#use-supabase-cloud-instead-of-local).
+- **The web app**: Next.js. Run it with Node (**option A**, best for development) or as a **Docker container** (**option B**, the production build).
+
+### Prerequisites
+
+| Tool | Version | Why |
+| --- | --- | --- |
+| [Docker Desktop](https://www.docker.com/products/docker-desktop/) (or Docker Engine on Linux) | recent | Runs local Supabase, and the app container in option B. It must be **running** before you start. |
+| [Node.js](https://nodejs.org/) | 22+ | Runs the Supabase CLI, the setup scripts and option A |
+| [pnpm](https://pnpm.io/installation) | 10+ | `corepack enable` installs the version pinned in `package.json` |
+
+The Supabase CLI is a dev dependency, so `pnpm install` installs it. Nothing global is needed.
+
+### Step 1: start the database (both options)
 
 ```bash
+git clone https://github.com/ThisIsSumit/founder-Reach.git
+cd founder-Reach
 pnpm install
-pnpm db:start                 # starts local Supabase in Docker (first run pulls images)
-cp .env.example .env.local    # then fill in the keys printed by `pnpm supabase status`
-pnpm db:reset                 # migrations + sample catalog, imports the researched catalog, creates the demo user
-pnpm dev                      # http://localhost:3000
+pnpm db:start          # starts Supabase in Docker; the first run downloads images (a few minutes)
+pnpm exec supabase status   # prints the URLs and keys used below
 ```
 
-Then click **Explore the demo account** on the login page. That account has a fictional sample profile. **Settings → Reset demo data** restores it.
+`pnpm db:start` skips Supabase services the app does not use (realtime, edge functions, analytics, image proxy and the connection pooler). That keeps it lighter.
 
-Useful local URLs:
+Then create `.env.local` from the template and fill in the two keys from `supabase status`:
 
-- Supabase Studio: <http://127.0.0.1:54323>
-- Mailpit (local email inbox): <http://127.0.0.1:54324>
+```bash
+cp .env.example .env.local
+```
 
-**Windows: `pnpm db:start` fails with "bind: An attempt was made to access a socket in a way forbidden by its access permissions".** Windows NAT (WinNAT, used by Hyper-V and WSL) reserves blocks of TCP ports at boot, and the block can cover Supabase's 54321–54327. Check with `netsh interface ipv4 show excludedportrange protocol=tcp`. Fix it from an administrator terminal with `net stop winnat`, then `pnpm db:start`, then `net start winnat`. You can also move the ports in [supabase/config.jsonc](supabase/config.jsonc) and update `NEXT_PUBLIC_SUPABASE_URL` and `MAILPIT_URL` to match.
+| In `.env.local` | Value from `supabase status` |
+| --- | --- |
+| `NEXT_PUBLIC_SUPABASE_URL` | "API URL", normally `http://127.0.0.1:54321` |
+| `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | "Publishable key" (`sb_publishable_…`) |
+| `SUPABASE_SERVICE_ROLE_KEY` | "Secret key" (`sb_secret_…`) |
+| `DEMO_USER_PASSWORD` | Any password of 8+ characters; the seed script creates the demo account with it |
 
-### Environment variables
+Load the schema and data:
 
-See [.env.example](.env.example).
+```bash
+pnpm db:reset          # migrations, fictional sample catalog, the researched catalog, and the demo account
+```
+
+The AI settings are optional. `AI_PROVIDER=template` runs the app with no AI at all. For AI drafts, use `gemini` with a `GEMINI_API_KEY` (from <https://aistudio.google.com/apikey>), or `ollama` with a local model.
+
+### Option A: run the app with Node (development)
+
+```bash
+pnpm dev               # http://localhost:3000
+```
+
+Open <http://localhost:3000>, choose **Sign in**, then **Explore the demo account**. The demo account has a fictional sample profile, and **Settings → Reset demo data** restores it.
+
+### Option B: run the app in Docker
+
+This builds the production image from the [Dockerfile](Dockerfile) and runs it with [docker-compose.yml](docker-compose.yml). Do Step 1 first: the database stays outside the container.
+
+```bash
+cp .env.docker.example .env.docker
+# Fill in NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY, SUPABASE_SERVICE_ROLE_KEY and DEMO_USER_PASSWORD
+# (the same values as in .env.local)
+pnpm docker:up         # = docker compose --env-file .env.docker up --build
+```
+
+Open <http://localhost:3000>. To stop it, press `Ctrl+C` or run `pnpm docker:down`. To run it in the background, use `docker compose --env-file .env.docker up --build -d`.
+
+Use Docker's own address for anything running on your machine. **Inside a container, `127.0.0.1` means the container itself**, not your machine, so the container reaches your machine at `host.docker.internal` instead. `.env.docker.example` is already set up for this:
+
+| Setting | Used by | Value for local Supabase |
+| --- | --- | --- |
+| `NEXT_PUBLIC_SUPABASE_URL` | your browser | `http://127.0.0.1:54321` |
+| `SUPABASE_INTERNAL_URL` | the server in the container | `http://host.docker.internal:54321` |
+| `MAILPIT_URL` | the server, for test sends | `http://host.docker.internal:54324` |
+| `OLLAMA_BASE_URL` | the server, if `AI_PROVIDER=ollama` | `http://host.docker.internal:11434` |
+
+The server keeps the browser's login cookie name even when it uses `SUPABASE_INTERNAL_URL`, so sessions work across both addresses ([src/lib/supabase/cookie-name.ts](src/lib/supabase/cookie-name.ts)).
+
+How the build handles settings:
+
+- **`NEXT_PUBLIC_*` values are compiled into the browser code.** After changing them, rebuild with `pnpm docker:up`, since it always runs `--build`. They are public by design: a URL, the publishable key and the site URL.
+- **Secrets are only passed at runtime**, from `.env.docker` via `env_file`. The image contains no `.env` files and no keys; [.dockerignore](.dockerignore) keeps them out of the build.
+- The image uses Next.js [standalone output](https://nextjs.org/docs/app/api-reference/config/next-config-js/output): about 270 MB, running as the non-root `node` user. `next.config.ts` turns standalone on only when `NEXT_OUTPUT=standalone`, which the Dockerfile sets, so `pnpm build` / `pnpm start` and Vercel are unaffected.
+- To use a different port on your machine, run `APP_PORT=8080 pnpm docker:up` and set `NEXT_PUBLIC_SITE_URL=http://localhost:8080`.
+
+The setup scripts (`pnpm db:reset`, `pnpm db:seed`, `pnpm catalog:import`, `pnpm test:db`) run on your machine with Node. They are not part of the image.
+
+### Local URLs
+
+| What | URL |
+| --- | --- |
+| The app | <http://localhost:3000> |
+| Supabase Studio (database browser) | <http://127.0.0.1:54323> |
+| Mailpit (inbox for auth emails and test sends; nothing leaves your machine) | <http://127.0.0.1:54324> |
+| Supabase API | <http://127.0.0.1:54321> |
+| Postgres | `postgresql://postgres:postgres@127.0.0.1:54322/postgres` |
+
+### Everyday commands
+
+```bash
+pnpm db:start             # start the database containers
+pnpm exec supabase stop   # stop them (data is kept in Docker volumes)
+pnpm db:reset             # wipe and rebuild the local database from migrations and seed data
+pnpm exec supabase stop --no-backup   # stop and DELETE all local data
+```
+
+### Troubleshooting
+
+- **`Cannot connect to the Docker daemon` or `docker: command not found`.** Start Docker Desktop and wait until it says it is running, then retry.
+- **Windows: `pnpm db:start` fails with "bind: An attempt was made to access a socket in a way forbidden by its access permissions".** Windows NAT (WinNAT, used by Hyper-V and WSL) reserves blocks of TCP ports at boot, and the block can cover Supabase's 54321–54327. Check with `netsh interface ipv4 show excludedportrange protocol=tcp`. Fix it from an administrator terminal: `net stop winnat`, then `pnpm db:start`, then `net start winnat`. Alternatively, change the ports in [supabase/config.jsonc](supabase/config.jsonc) and use the new ones in your env file.
+- **`port is already allocated`.** Another Supabase project or app is using the port. Stop it (`pnpm exec supabase stop --project-id <other>`) or change ports as above. For the app container, set `APP_PORT`.
+- **The app container shows errors or you are always signed out.** Check that `SUPABASE_INTERNAL_URL` is set in `.env.docker` (local Supabase only). Also check that `NEXT_PUBLIC_SUPABASE_URL` is the address your *browser* uses, then rebuild.
+- **Test sends fail in the container with "Could not reach Mailpit".** `MAILPIT_URL` must be `http://host.docker.internal:54324` in `.env.docker`, not `127.0.0.1`.
+- **On Linux, `host.docker.internal` does not resolve.** It is mapped by `extra_hosts: host-gateway` in `docker-compose.yml`, which needs Docker Engine 20.10 or later.
+- **`next build` complains that `NODE_ENV` is non-standard.** Remove `NODE_ENV` from your shell environment.
+
+## Use Supabase Cloud instead of local
+
+1. Create a project at <https://supabase.com>. Pick the region closest to where the app will run.
+2. Link it and push the schema:
+   ```bash
+   pnpm exec supabase login
+   pnpm exec supabase link --project-ref <project-ref>
+   pnpm exec supabase db push --remote                  # all migrations, including the private "resumes" bucket
+   pnpm exec supabase db push --remote --include-seed   # optional: fictional sample records the demo pipeline uses
+   ```
+3. Put the project's URL, publishable key and secret key (Project Settings → API) in `.env.local`, or in `.env.docker` without `SUPABASE_INTERNAL_URL`. Then load the data:
+   ```bash
+   pnpm catalog:import && pnpm db:seed
+   pnpm test:db          # optional: 44 security checks against the project
+   ```
+4. In Supabase, open **Authentication → URL Configuration**. Set the Site URL to where the app runs, and add `<site>/auth/confirm` as a redirect URL. Supabase's built-in auth emails are rate-limited to a few per hour. For real use, set up your own email server under **Authentication → SMTP**, or turn off "Confirm email" for a demo.
+
+Mailpit only exists locally. With a cloud project, set `EMAIL_PROVIDER=resend` (with `RESEND_API_KEY`) or `none`. Resend only sends from a domain you have verified there. Until then, use `onboarding@resend.dev`, which only delivers to the Resend account owner's address.
+
+## Deploy
+
+- **Vercel (recommended for Next.js).** Import the GitHub repo and add every variable from `.env.example` with your cloud values. Leave `SUPABASE_INTERNAL_URL`, `MAILPIT_URL` and `OLLAMA_*` unset. Set `NEXT_PUBLIC_SITE_URL` to the deployed URL. Under Settings → Functions, put the function region next to your Supabase region; each page makes several database queries, so distance adds up.
+- **Any Docker host.** Build with the `NEXT_PUBLIC_*` build args and run the image with the server variables at runtime. It is the same image as option B, without `SUPABASE_INTERNAL_URL`.
+
+## Environment variables
+
+See [.env.example](.env.example) (Node) and [.env.docker.example](.env.docker.example) (Docker).
 
 `SUPABASE_SERVICE_ROLE_KEY`, `DEMO_USER_*`, `GEMINI_API_KEY` and `RESEND_API_KEY` are server-only. They are read through [src/lib/server-env.ts](src/lib/server-env.ts), which imports `server-only`, so the build fails if client code imports them.
 
+`SUPABASE_INTERNAL_URL` is optional. Set it only when the server must reach Supabase at a different address from the browser, as in Docker with local Supabase.
+
 `CONTACT_EMAIL` is optional. If set, it is published as the contact address on [/privacy](<src/app/(marketing)/privacy/page.tsx>). If unset, the page says no contact address is published.
 
-### Scripts
+## Scripts
 
 | Script | What it does |
 | --- | --- |
 | `pnpm dev` | Next.js dev server |
+| `pnpm docker:up` | Build and run the app container (`docker compose --env-file .env.docker up --build`) |
+| `pnpm docker:down` | Stop and remove the app container |
 | `pnpm typecheck` | `tsc --noEmit` |
 | `pnpm lint` | ESLint |
-| `pnpm test` | Vitest unit tests (validation, resume parser on real PDF fixtures, grounding, merge, AI provider with mocks, catalog dataset rules, the evidence matcher, the matching engine against four contrasting profiles and the real catalog, email generation (template, grounding guard, AI path with a mock provider) the test-send mail providers with mocked HTTP, and the landing page's showcase data (verified-only catalog, sample-profile flags, sentence attribution)) |
-| `pnpm test:db` | Security checks against the running local DB: RLS, column grants, CHECK constraints, storage policies, send-log and activity integrity (creates and deletes two throwaway users) |
+| `pnpm test` | Vitest unit tests (validation, resume parser on real PDF fixtures, grounding, merge, AI provider with mocks, catalog dataset rules, the evidence matcher, the matching engine against four contrasting profiles and the real catalog, email generation (template, grounding guard, AI path with a mock provider), the test-send mail providers with mocked HTTP, and the landing page's showcase data (verified-only catalog, sample-profile flags, sentence attribution) and the Supabase cookie-name rule) |
+| `pnpm test:db` | Security checks against the database in `.env.local` (local or cloud): RLS, column grants, CHECK constraints, storage policies, send-log and activity integrity (creates and deletes two throwaway users) |
 | `pnpm db:start` | Start local Supabase (unused services excluded) |
 | `pnpm db:reset` | Recreate the DB from migrations and the sample seed, import the researched catalog, then create or refresh the demo user |
 | `pnpm catalog:verify` | Re-fetch every source page in `data/catalog/startups.json` and check each quoted excerpt and profile link is still there. Writes `data/catalog/verification.json` |
@@ -101,6 +228,8 @@ scripts/test-db.ts        database security checks (pnpm test:db)
 scripts/parse-resume.ts   debug: npx tsx scripts/parse-resume.ts file.pdf
 tests/unit/               Vitest
 tests/fixtures/resumes/   FICTIONAL sample resumes (HTML source + generated PDF)
+Dockerfile                production image (Next.js standalone server)
+docker-compose.yml        runs the app container against local or cloud Supabase
 ```
 
 ## Security model

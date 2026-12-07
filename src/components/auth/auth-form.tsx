@@ -9,7 +9,7 @@ import { Field } from "@/components/profile/field";
 import { signIn, signUp } from "@/server/actions/auth";
 import type { ActionResult } from "@/lib/types";
 
-export function AuthForm({ mode, next }: { mode: "login" | "signup"; next?: string }) {
+export function AuthForm({ mode, next, defaultName }: { mode: "login" | "signup"; next?: string; defaultName?: string }) {
   const action = mode === "login" ? signIn : signUp;
   const [state, formAction, pending] = useActionState<ActionResult | null, FormData>(action, null);
   const fieldErrors = state && !state.ok ? state.fieldErrors : undefined;
@@ -19,7 +19,14 @@ export function AuthForm({ mode, next }: { mode: "login" | "signup"; next?: stri
       {next ? <input type="hidden" name="next" value={next} /> : null}
       {mode === "signup" ? (
         <Field label="Full name" htmlFor="full_name" error={fieldErrors?.full_name?.[0]}>
-          <Input id="full_name" name="full_name" autoComplete="name" required aria-invalid={Boolean(fieldErrors?.full_name)} />
+          <Input
+            id="full_name"
+            name="full_name"
+            autoComplete="name"
+            required
+            defaultValue={defaultName}
+            aria-invalid={Boolean(fieldErrors?.full_name)}
+          />
         </Field>
       ) : null}
       <Field label="Email" htmlFor="email" error={fieldErrors?.email?.[0]}>
