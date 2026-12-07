@@ -1,0 +1,2373 @@
+{
+  "researched_at": "2026-12-06",
+  "method": "Each fact was taken from the company's English Wikipedia article or its official website and recorded with a verbatim excerpt. scripts/catalog-verify.ts re-fetches every source and checks each excerpt; the importer drops any field whose excerpts cannot be found. No founder email addresses were found published as personal contacts on the pages checked, so none are stored.",
+  "startups": [
+    {
+      "slug": "razorpay",
+      "name": "Razorpay",
+      "legal_name": null,
+      "website": "https://razorpay.com/",
+      "domain": "razorpay.com",
+      "industry": "Fintech",
+      "tags": [
+        "payments",
+        "business banking",
+        "B2B"
+      ],
+      "stage": null,
+      "hq_city": "Bengaluru",
+      "founded_year": null,
+      "size_band": null,
+      "description": "Payments and money-management platform for online businesses in India, founded by IIT Roorkee alumni and based in Bengaluru.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "Builds developer-friendly payment and money-management tools for online businesses.",
+          "source_url": "https://razorpay.com/about/",
+          "excerpt": "Razorpay aims to revolutionize money management for online businesses by providing clean, developer-friendly"
+        },
+        {
+          "field": "headquarters",
+          "claim": "Lists its office address in Bengaluru.",
+          "source_url": "https://razorpay.com/",
+          "excerpt": "1st Floor, SJR Cyber, 22 Laskar Hosur Road, Adugodi, Bengaluru 560030, Karnataka, India"
+        },
+        {
+          "field": "founders",
+          "claim": "Founded by IIT Roorkee alumni.",
+          "source_url": "https://razorpay.com/about/",
+          "excerpt": "Founded by IIT Roorkee alumni, Razorpay aims to revolutionize money management for online businesses"
+        }
+      ],
+      "founders": []
+    },
+    {
+      "slug": "zerodha",
+      "name": "Zerodha",
+      "legal_name": "Zerodha Broking Ltd",
+      "website": "https://zerodha.com/",
+      "domain": "zerodha.com",
+      "industry": "Fintech",
+      "tags": [
+        "stock broking",
+        "investing",
+        "bootstrapped"
+      ],
+      "stage": "bootstrapped",
+      "hq_city": "Bengaluru",
+      "founded_year": 2010,
+      "size_band": null,
+      "description": "Bengaluru-based online brokerage and financial services company, founded in 2010 and bootstrapped by Nithin and Nikhil Kamath.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "An Indian brokerage and financial services company based in Bengaluru.",
+          "source_url": "https://en.wikipedia.org/wiki/Zerodha",
+          "excerpt": "Zerodha Broking Ltd is an Indian brokerage and financial services company, based in Bengaluru"
+        },
+        {
+          "field": "headquarters",
+          "claim": "Based in Bengaluru.",
+          "source_url": "https://en.wikipedia.org/wiki/Zerodha",
+          "excerpt": "Zerodha Broking Ltd is an Indian brokerage and financial services company, based in Bengaluru"
+        },
+        {
+          "field": "legal_name",
+          "claim": "Legal name is Zerodha Broking Ltd.",
+          "source_url": "https://en.wikipedia.org/wiki/Zerodha",
+          "excerpt": "Zerodha Broking Ltd is an Indian brokerage and financial services company, based in Bengaluru"
+        },
+        {
+          "field": "founded_year",
+          "claim": "Founded in August 2010 by Nithin and Nikhil Kamath.",
+          "source_url": "https://en.wikipedia.org/wiki/Zerodha",
+          "excerpt": "Zerodha was founded in August 2010 by brothers Nithin Kamath and Nikhil Kamath as a discount brokerage firm"
+        },
+        {
+          "field": "funding_stage",
+          "claim": "Founded and bootstrapped by Nithin and Nikhil Kamath.",
+          "source_url": "https://en.wikipedia.org/wiki/Zerodha",
+          "excerpt": "Zerodha was founded and bootstrapped by brothers Nithin and Nikhil Kamath"
+        },
+        {
+          "field": "other",
+          "claim": "Says over 1.8 crore clients use its platforms.",
+          "source_url": "https://zerodha.com/about/",
+          "excerpt": "Over 1.8+ crore clients place billions of orders every year through our powerful ecosystem of investment platforms"
+        }
+      ],
+      "founders": [
+        {
+          "full_name": "Nithin Kamath",
+          "designation": "Founder & CEO",
+          "linkedin": null,
+          "website": {
+            "url": "https://nithinkamath.me/",
+            "linked_from": "https://zerodha.com/about/"
+          },
+          "evidence": [
+            {
+              "field": "designation",
+              "claim": "Founder and CEO of Zerodha.",
+              "source_url": "https://en.wikipedia.org/wiki/Nithin_Kamath",
+              "excerpt": "is an Indian entrepreneur and the founder and chief executive officer (CEO) of Zerodha"
+            },
+            {
+              "field": "founded",
+              "claim": "Co-founded Zerodha in 2010 with his brother Nikhil Kamath.",
+              "source_url": "https://en.wikipedia.org/wiki/Nithin_Kamath",
+              "excerpt": "In 2010, Kamath co-founded Zerodha with his brother Nikhil Kamath"
+            },
+            {
+              "field": "prior_work",
+              "claim": "Began trading in the stock market at 17, initially managing his father's trading account.",
+              "source_url": "https://en.wikipedia.org/wiki/Nithin_Kamath",
+              "excerpt": "Kamath began trading in the stock market at the age of 17, initially managing his father's trading account"
+            }
+          ],
+          "contact": {
+            "public_email": null,
+            "email_source_url": null,
+            "sources_checked": [
+              "https://zerodha.com/about/",
+              "https://zerodha.com/",
+              "https://en.wikipedia.org/wiki/Nithin_Kamath"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "cred",
+      "name": "CRED",
+      "legal_name": "Dreamplug Technologies Private Limited",
+      "website": "https://cred.club/",
+      "domain": "cred.club",
+      "industry": "Fintech",
+      "tags": [
+        "credit cards",
+        "bill payments",
+        "rewards"
+      ],
+      "stage": "series_c_plus",
+      "hq_city": "Bengaluru",
+      "founded_year": 2018,
+      "size_band": null,
+      "description": "Members-only platform for credit card bill payments and rewards that has expanded into lending and other financial services.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "Operates a platform for bill payments, lending and other financial services.",
+          "source_url": "https://en.wikipedia.org/wiki/Cred_(company)",
+          "excerpt": "the company operates a platform for bill payments, lending, and other financial services"
+        },
+        {
+          "field": "other",
+          "claim": "Describes itself as a members-only club.",
+          "source_url": "https://cred.club/",
+          "excerpt": "CRED is a members-only club that rewards trustworthy individuals with financial and lifestyle progress"
+        },
+        {
+          "field": "headquarters",
+          "claim": "Headquartered in Bengaluru; legally Dreamplug Technologies Private Limited.",
+          "source_url": "https://en.wikipedia.org/wiki/Cred_(company)",
+          "excerpt": "CRED, legally known as Dreamplug Technologies Private Limited, is an Indian financial technology company headquartered in Bengaluru, Karnataka"
+        },
+        {
+          "field": "legal_name",
+          "claim": "Legal name is Dreamplug Technologies Private Limited.",
+          "source_url": "https://en.wikipedia.org/wiki/Cred_(company)",
+          "excerpt": "CRED, legally known as Dreamplug Technologies Private Limited, is an Indian financial technology company headquartered in Bengaluru, Karnataka"
+        },
+        {
+          "field": "founded_year",
+          "claim": "Started in 2018 by Kunal Shah.",
+          "source_url": "https://en.wikipedia.org/wiki/Cred_(company)",
+          "excerpt": "Cred was started in 2018 by Kunal Shah as a reward-based credit card payments app"
+        },
+        {
+          "field": "funding_stage",
+          "claim": "Raised a Series F round in June 2022.",
+          "source_url": "https://en.wikipedia.org/wiki/Cred_(company)",
+          "excerpt": "In June 2022, CRED raised $80 million in a Series F funding round led by Singapore's sovereign wealth fund, GIC, valuing the company at around $6.4 billion"
+        }
+      ],
+      "founders": [
+        {
+          "full_name": "Kunal Shah",
+          "designation": "Founder (former CEO)",
+          "linkedin": null,
+          "website": null,
+          "evidence": [
+            {
+              "field": "founded",
+              "claim": "Founded CRED, a members-only credit card bill payment rewards platform.",
+              "source_url": "https://en.wikipedia.org/wiki/Kunal_Shah",
+              "excerpt": "He later founded CRED, a members-only credit-card bill payment rewards platform"
+            },
+            {
+              "field": "designation",
+              "claim": "Stepped down as CRED's CEO in June 2026 to become global head of WhatsApp, as part of Meta's investment in CRED.",
+              "source_url": "https://en.wikipedia.org/wiki/Cred_(company)",
+              "excerpt": "As part of Meta's investment deal in CRED in June 2026, founder Kunal Shah stepped down as CEO to become global head of WhatsApp"
+            },
+            {
+              "field": "prior_work",
+              "claim": "Co-founded the recharge platform FreeCharge, which Snapdeal acquired in 2015.",
+              "source_url": "https://en.wikipedia.org/wiki/Kunal_Shah",
+              "excerpt": "He co-founded the online recharge platform FreeCharge, which was acquired by Snapdeal in 2015"
+            },
+            {
+              "field": "education",
+              "claim": "Studied philosophy at Wilson College, Mumbai.",
+              "source_url": "https://en.wikipedia.org/wiki/Kunal_Shah",
+              "excerpt": "Shah studied philosophy at Wilson College in Mumbai"
+            }
+          ],
+          "contact": {
+            "public_email": null,
+            "email_source_url": null,
+            "sources_checked": [
+              "https://cred.club/",
+              "https://cred.club/about",
+              "https://en.wikipedia.org/wiki/Kunal_Shah"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "groww",
+      "name": "Groww",
+      "legal_name": "Groww Invest Tech Pvt. Ltd.",
+      "website": "https://groww.in/",
+      "domain": "groww.in",
+      "industry": "Fintech",
+      "tags": [
+        "stock broking",
+        "mutual funds",
+        "investing"
+      ],
+      "stage": null,
+      "hq_city": "Bengaluru",
+      "founded_year": null,
+      "size_band": null,
+      "description": "Online investment platform and stock broker for retail investors, with its registered office in Bengaluru.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "Describes itself as India's largest stock broker by active customers.",
+          "source_url": "https://groww.in/",
+          "excerpt": "Groww is India's largest Stock Broker with more than 1.4 crore active customers"
+        },
+        {
+          "field": "headquarters",
+          "claim": "Registered office is in Bellandur, Bengaluru.",
+          "source_url": "https://groww.in/",
+          "excerpt": "Registered office and Correspondence office - Vaishnavi Tech Park, South Tower, 3rd floor, Sarjapur Main Road, Bellandur, Bengaluru"
+        },
+        {
+          "field": "legal_name",
+          "claim": "Legal entity is Groww Invest Tech Pvt. Ltd. (formerly Nextbillion Technology).",
+          "source_url": "https://groww.in/",
+          "excerpt": "Groww Invest Tech Pvt. Ltd. (Formerly known as Nextbillion Technology Pvt. Ltd)"
+        }
+      ],
+      "founders": []
+    },
+    {
+      "slug": "juspay",
+      "name": "Juspay",
+      "legal_name": null,
+      "website": "https://juspay.io/",
+      "domain": "juspay.io",
+      "industry": "Fintech",
+      "tags": [
+        "payments infrastructure",
+        "checkout",
+        "UPI"
+      ],
+      "stage": "series_c_plus",
+      "hq_city": "Bengaluru",
+      "founded_year": null,
+      "size_band": "1000+",
+      "description": "Payments infrastructure company offering payment orchestration and checkout for enterprises, headquartered in Bengaluru.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "Provides payment orchestration for enterprises.",
+          "source_url": "https://juspay.io/about",
+          "excerpt": "Trusted by leading enterprises worldwide, Juspay simplifies payment orchestration and global coverage"
+        },
+        {
+          "field": "headquarters",
+          "claim": "Headquartered in Bangalore with 1,500+ payment experts across several countries.",
+          "source_url": "https://juspay.io/about",
+          "excerpt": "Headquartered in Bangalore, our global network of 1,500+ payment experts operates across Dubai, Dublin, San Francisco"
+        },
+        {
+          "field": "employees",
+          "claim": "Says it has a network of 1,500+ payment experts.",
+          "source_url": "https://juspay.io/about",
+          "excerpt": "Headquartered in Bangalore, our global network of 1,500+ payment experts operates across Dubai, Dublin, San Francisco"
+        },
+        {
+          "field": "funding_stage",
+          "claim": "Raised a $50 million Series D follow-on round in January 2026.",
+          "source_url": "https://juspay.io/about",
+          "excerpt": "Juspay secured $50 million in a Series D follow-on round in January 2026, from WestBridge Capital Management"
+        }
+      ],
+      "founders": []
+    },
+    {
+      "slug": "phonepe",
+      "name": "PhonePe",
+      "legal_name": null,
+      "website": "https://www.phonepe.com/",
+      "domain": "phonepe.com",
+      "industry": "Fintech",
+      "tags": [
+        "UPI",
+        "digital payments",
+        "financial services"
+      ],
+      "stage": null,
+      "hq_city": "Bengaluru",
+      "founded_year": 2015,
+      "size_band": null,
+      "description": "Digital payments and financial services company headquartered in Bengaluru, founded in December 2015.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "A digital payments and financial services company headquartered in Bengaluru.",
+          "source_url": "https://en.wikipedia.org/wiki/PhonePe",
+          "excerpt": "PhonePe is an Indian digital payments and financial services company, headquartered in Bengaluru"
+        },
+        {
+          "field": "headquarters",
+          "claim": "Headquartered in Bengaluru.",
+          "source_url": "https://en.wikipedia.org/wiki/PhonePe",
+          "excerpt": "PhonePe is an Indian digital payments and financial services company, headquartered in Bengaluru"
+        },
+        {
+          "field": "founded_year",
+          "claim": "Founded in December 2015 by Sameer Nigam, Rahul Chari and Burzin Engineer.",
+          "source_url": "https://en.wikipedia.org/wiki/PhonePe",
+          "excerpt": "It was founded in December 2015, by Sameer Nigam, Rahul Chari and Burzin Engineer"
+        },
+        {
+          "field": "other",
+          "claim": "Media reports say it filed draft IPO papers with SEBI in September 2025.",
+          "source_url": "https://en.wikipedia.org/wiki/PhonePe",
+          "excerpt": "According to media reports, in September 2025, PhonePe filed draft papers with SEBI for IPO via the confidential pre filing route"
+        }
+      ],
+      "founders": []
+    },
+    {
+      "slug": "physics-wallah",
+      "name": "Physics Wallah",
+      "legal_name": null,
+      "website": "https://www.pw.live/",
+      "domain": "pw.live",
+      "industry": "Edtech",
+      "tags": [
+        "exam preparation",
+        "JEE",
+        "NEET"
+      ],
+      "stage": "public",
+      "hq_city": "Delhi NCR",
+      "founded_year": 2020,
+      "size_band": null,
+      "description": "Edtech company offering exam-preparation courses, headquartered in Noida. Started as a YouTube channel in 2016 and became a company in 2020.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "Describes itself as an edtech platform.",
+          "source_url": "https://pw.live/",
+          "excerpt": "Physics Wallah is an Indian edtech platform that provides accessible & comprehensive learning experiences"
+        },
+        {
+          "field": "headquarters",
+          "claim": "Headquartered in Noida.",
+          "source_url": "https://en.wikipedia.org/wiki/Physics_Wallah",
+          "excerpt": "is an Indian educational technology company headquartered in Noida"
+        },
+        {
+          "field": "founded_year",
+          "claim": "Established as a company in 2020 by Alakh Pandey and Prateek Maheshwari.",
+          "source_url": "https://en.wikipedia.org/wiki/Physics_Wallah",
+          "excerpt": "In 2020, Pandey, along with his co-founder, Prateek Maheshwari, established Physics Wallah as a company."
+        },
+        {
+          "field": "listing_status",
+          "claim": "Went public on Indian exchanges through an IPO.",
+          "source_url": "https://en.wikipedia.org/wiki/Physics_Wallah",
+          "excerpt": "Physics Wallah went public on the Indian exchanges with a ₹3,480 crore (US$370 million) initial public offering"
+        }
+      ],
+      "founders": [
+        {
+          "full_name": "Alakh Pandey",
+          "designation": "Founder & CEO",
+          "linkedin": null,
+          "website": null,
+          "evidence": [
+            {
+              "field": "designation",
+              "claim": "Founder and CEO of Physics Wallah.",
+              "source_url": "https://pw.live/about-us",
+              "excerpt": "Alakh Pandey, the visionary Founder and CEO of Physics Wallah (PW), is on a mission to democratize education in India."
+            },
+            {
+              "field": "founded",
+              "claim": "Established Physics Wallah as a company in 2020 with co-founder Prateek Maheshwari.",
+              "source_url": "https://en.wikipedia.org/wiki/Physics_Wallah",
+              "excerpt": "In 2020, Pandey, along with his co-founder, Prateek Maheshwari, established Physics Wallah as a company."
+            },
+            {
+              "field": "prior_work",
+              "claim": "Physics Wallah began in 2016 as a YouTube channel he hosted.",
+              "source_url": "https://en.wikipedia.org/wiki/Physics_Wallah",
+              "excerpt": "was founded in 2016 as a YouTube channel hosted by Alakh Pandey, an educator hailing from Prayagraj"
+            }
+          ],
+          "contact": {
+            "public_email": null,
+            "email_source_url": null,
+            "sources_checked": [
+              "https://pw.live/",
+              "https://pw.live/about-us"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "unacademy",
+      "name": "Unacademy",
+      "legal_name": null,
+      "website": "https://unacademy.com/",
+      "domain": "unacademy.com",
+      "industry": "Edtech",
+      "tags": [
+        "online courses",
+        "exam preparation",
+        "live classes"
+      ],
+      "stage": null,
+      "hq_city": "Bengaluru",
+      "founded_year": 2015,
+      "size_band": null,
+      "description": "Online learning platform hosting courses and exam-preparation material, headquartered in Bengaluru. upGrad signed a term sheet to acquire it in March 2026.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "Hosts online courses and exam-preparation material.",
+          "source_url": "https://en.wikipedia.org/wiki/Unacademy",
+          "excerpt": "It provides an online educational platform that hosts online courses and exam preparation materials."
+        },
+        {
+          "field": "headquarters",
+          "claim": "Headquartered in Bengaluru.",
+          "source_url": "https://en.wikipedia.org/wiki/Unacademy",
+          "excerpt": "Unacademy is an Indian educational technology company. The company is headquartered in Bengaluru."
+        },
+        {
+          "field": "founded_year",
+          "claim": "Founded in 2015 by Gaurav Munjal, Hemesh Singh and Roman Saini.",
+          "source_url": "https://en.wikipedia.org/wiki/Unacademy",
+          "excerpt": "The company was founded by Gaurav Munjal, Hemesh Singh and Roman Saini in 2015."
+        },
+        {
+          "field": "other",
+          "claim": "upGrad signed a term sheet in March 2026 to acquire Unacademy in an all-stock deal.",
+          "source_url": "https://en.wikipedia.org/wiki/Unacademy",
+          "excerpt": "In March 2026, upGrad signed a term sheet to acquire Unacademy in an all-stock transaction."
+        }
+      ],
+      "founders": [
+        {
+          "full_name": "Gaurav Munjal",
+          "designation": "Co-founder",
+          "linkedin": null,
+          "website": null,
+          "evidence": [
+            {
+              "field": "designation",
+              "claim": "Co-founder of Unacademy, expected to keep leading it after the proposed acquisition.",
+              "source_url": "https://en.wikipedia.org/wiki/Unacademy",
+              "excerpt": "Unacademy co-founder Gaurav Munjal was expected to continue leading the company after the acquisition."
+            },
+            {
+              "field": "founded",
+              "claim": "Unacademy started as a YouTube channel he created (Wikipedia dates this to 2015; Unacademy's own site says the channel began in 2010).",
+              "source_url": "https://en.wikipedia.org/wiki/Unacademy",
+              "excerpt": "Unacademy started off as a YouTube channel created by Gaurav Munjal in 2015"
+            },
+            {
+              "field": "other",
+              "claim": "Unacademy says it began as a YouTube channel in 2010 and became a platform in 2015.",
+              "source_url": "https://unacademy.com/about",
+              "excerpt": "From a YouTube channel that started in 2010, we became a feature-rich educational technology platform in 2015"
+            }
+          ],
+          "contact": {
+            "public_email": null,
+            "email_source_url": null,
+            "sources_checked": [
+              "https://unacademy.com/",
+              "https://unacademy.com/about"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "upgrad",
+      "name": "upGrad",
+      "legal_name": null,
+      "website": "https://www.upgrad.com/",
+      "domain": "upgrad.com",
+      "industry": "Edtech",
+      "tags": [
+        "upskilling",
+        "online degrees",
+        "higher education"
+      ],
+      "stage": null,
+      "hq_city": null,
+      "founded_year": null,
+      "size_band": null,
+      "description": "Online higher-education and upskilling platform co-founded by Ronnie Screwvala.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "Describes itself as an upskilling platform.",
+          "source_url": "https://upgrad.com/",
+          "excerpt": "Master tomorrow's skills with India’s top upskilling platform."
+        },
+        {
+          "field": "founders",
+          "claim": "Co-founded by Ronnie Screwvala.",
+          "source_url": "https://en.wikipedia.org/wiki/Ronnie_Screwvala",
+          "excerpt": "Screwvala co-founded upGrad, which is one of the largest Online Education companies in India"
+        }
+      ],
+      "founders": [
+        {
+          "full_name": "Ronnie Screwvala",
+          "designation": "Co-founder",
+          "linkedin": null,
+          "website": null,
+          "evidence": [
+            {
+              "field": "founded",
+              "claim": "Co-founded upGrad.",
+              "source_url": "https://en.wikipedia.org/wiki/Ronnie_Screwvala",
+              "excerpt": "Screwvala co-founded upGrad, which is one of the largest Online Education companies in India"
+            },
+            {
+              "field": "prior_work",
+              "claim": "Founded UTV and grew it into a media conglomerate.",
+              "source_url": "https://en.wikipedia.org/wiki/Ronnie_Screwvala",
+              "excerpt": "Screwvala founded UTV and over the period grew it into a media conglomerate spanning a leading movie studio"
+            },
+            {
+              "field": "education",
+              "claim": "Attended Cathedral and John Connon School and Sydenham College in Mumbai.",
+              "source_url": "https://en.wikipedia.org/wiki/Ronnie_Screwvala",
+              "excerpt": "Screwvala schooled and went to college in Mumbai at Cathedral and John Connon School and Sydenham College."
+            }
+          ],
+          "contact": {
+            "public_email": null,
+            "email_source_url": null,
+            "sources_checked": [
+              "https://upgrad.com/"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "scaler",
+      "name": "Scaler",
+      "legal_name": null,
+      "website": "https://www.scaler.com/",
+      "domain": "scaler.com",
+      "industry": "Edtech",
+      "tags": [
+        "upskilling",
+        "software engineering",
+        "InterviewBit"
+      ],
+      "stage": null,
+      "hq_city": "Bengaluru",
+      "founded_year": null,
+      "size_band": null,
+      "description": "Online upskilling platform for working tech professionals, founded by IIIT Hyderabad alumni Anshuman Singh and Abhimanyu Saxena.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "An online upskilling platform for working tech professionals.",
+          "source_url": "https://www.scaler.com/about",
+          "excerpt": "Scaler Academy is an online transformative upskilling platform for working tech professionals."
+        },
+        {
+          "field": "founders",
+          "claim": "Founded by IIIT Hyderabad alumni Anshuman Singh and Abhimanyu Saxena.",
+          "source_url": "https://www.scaler.com/about",
+          "excerpt": "Founded by IIIT Hyderabad alums Anshuman Singh and Abhimanyu Saxena."
+        },
+        {
+          "field": "headquarters",
+          "claim": "Its registered address is in Electronics City, Bengaluru.",
+          "source_url": "https://scaler.com/",
+          "excerpt": "Parappana Agrahar Electronic City Rd, Electronics City Phase 1 Bengaluru, Karnataka 560100"
+        },
+        {
+          "field": "other",
+          "claim": "Says it has raised $76.5 million to date and is operationally profitable.",
+          "source_url": "https://www.scaler.com/about",
+          "excerpt": "We have raised 76.5 million USD in investment to date and are operationally profitable."
+        }
+      ],
+      "founders": []
+    },
+    {
+      "slug": "practo",
+      "name": "Practo",
+      "legal_name": null,
+      "website": "https://www.practo.com/",
+      "domain": "practo.com",
+      "industry": "Healthtech",
+      "tags": [
+        "doctor discovery",
+        "online consultation",
+        "clinic software"
+      ],
+      "stage": null,
+      "hq_city": null,
+      "founded_year": 2008,
+      "size_band": null,
+      "description": "Healthcare platform for finding doctors, booking appointments and online consultations, co-founded in 2008.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "Says its mission is to make quality healthcare affordable and accessible.",
+          "source_url": "https://practo.com/company/about",
+          "excerpt": "Practo is on a mission to make quality healthcare affordable and accessible for over a billion+ Indians."
+        },
+        {
+          "field": "founded_year",
+          "claim": "Co-founded in 2008 by Shashank ND, Abhinav Lal and Siddhartha Nihalani.",
+          "source_url": "https://www.practo.com/company/leadership",
+          "excerpt": "Shashank co-founded Practo in 2008 with his NITK Surathkal friend, Abhinav Lal & Siddhartha Nihalani."
+        }
+      ],
+      "founders": [
+        {
+          "full_name": "Shashank ND",
+          "designation": "Co-founder",
+          "linkedin": null,
+          "website": null,
+          "evidence": [
+            {
+              "field": "founded",
+              "claim": "Co-founded Practo in 2008 with Abhinav Lal and Siddhartha Nihalani.",
+              "source_url": "https://www.practo.com/company/leadership",
+              "excerpt": "Shashank co-founded Practo in 2008 with his NITK Surathkal friend, Abhinav Lal & Siddhartha Nihalani."
+            }
+          ],
+          "contact": {
+            "public_email": null,
+            "email_source_url": null,
+            "sources_checked": [
+              "https://practo.com/",
+              "https://practo.com/company/about",
+              "https://www.practo.com/company/leadership"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "pharmeasy",
+      "name": "PharmEasy",
+      "legal_name": null,
+      "website": "https://pharmeasy.in/",
+      "domain": "pharmeasy.in",
+      "industry": "Healthtech",
+      "tags": [
+        "e-pharmacy",
+        "diagnostics",
+        "telehealth"
+      ],
+      "stage": null,
+      "hq_city": "Mumbai",
+      "founded_year": 2015,
+      "size_band": null,
+      "description": "E-pharmacy selling medicines, diagnostics and telehealth services online, founded in Mumbai in 2015.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "An e-pharmacy selling medicines, diagnostics and telehealth online.",
+          "source_url": "https://en.wikipedia.org/wiki/PharmEasy",
+          "excerpt": "PharmEasy is an Indian e-pharmacy company that sells medicines, diagnostics and telehealth online."
+        },
+        {
+          "field": "founded_year",
+          "claim": "Founded in Mumbai in 2015 by Dharmil Sheth and Dhaval Shah.",
+          "source_url": "https://en.wikipedia.org/wiki/PharmEasy",
+          "excerpt": "The company was founded in 2015 by Dharmil Sheth and Dhaval Shah in Mumbai"
+        },
+        {
+          "field": "headquarters",
+          "claim": "Lists an office in Ghatkopar West, Mumbai.",
+          "source_url": "https://pharmeasy.in/about-us",
+          "excerpt": "opposite Damodar Park, Ghatkopar West, Mumbai, Maharashtra 400086"
+        },
+        {
+          "field": "other",
+          "claim": "Withdrew its IPO plans in August 2022.",
+          "source_url": "https://en.wikipedia.org/wiki/PharmEasy",
+          "excerpt": "The company withdrew its IPO plans in August 2022."
+        }
+      ],
+      "founders": []
+    },
+    {
+      "slug": "qure-ai",
+      "name": "Qure.ai",
+      "legal_name": null,
+      "website": "https://qure.ai/",
+      "domain": "qure.ai",
+      "industry": "Healthtech",
+      "tags": [
+        "medical imaging",
+        "AI",
+        "diagnostics"
+      ],
+      "stage": null,
+      "hq_city": null,
+      "founded_year": 2016,
+      "size_band": null,
+      "description": "Health AI company, founded in 2016, that builds AI tools for medical imaging for health systems, life sciences and public health.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "Offers a multimodal AI platform for health systems, life sciences and public health.",
+          "source_url": "https://qure.ai/",
+          "excerpt": "One multimodal platform for US health systems, life sciences and public health partners."
+        },
+        {
+          "field": "founded_year",
+          "claim": "Founded in 2016.",
+          "source_url": "https://qure.ai/about-us",
+          "excerpt": "Qure.ai was founded in 2016. Our vision statement is to use artificial intelligence to make healthcare more accessible"
+        }
+      ],
+      "founders": []
+    },
+    {
+      "slug": "ninjacart",
+      "name": "Ninjacart",
+      "legal_name": null,
+      "website": "https://ninjacart.com/",
+      "domain": "ninjacart.com",
+      "industry": "Agritech",
+      "tags": [
+        "agri supply chain",
+        "fresh produce",
+        "agri finance"
+      ],
+      "stage": null,
+      "hq_city": "Bengaluru",
+      "founded_year": 2015,
+      "size_band": null,
+      "description": "Agritech company building commerce, finance and fulfilment products for small agri businesses, operating since 2015 from Bengaluru.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "Builds products and services for small businesses across the agri value chain.",
+          "source_url": "https://ninjacart.com/",
+          "excerpt": "we create products and services that help small businesses grow, across the value chain."
+        },
+        {
+          "field": "founded_year",
+          "claim": "Says it has been working on the agri ecosystem since 2015.",
+          "source_url": "https://ninjacart.com/about-us/",
+          "excerpt": "Since 2015, we are on a journey of transforming the agri ecosystem"
+        },
+        {
+          "field": "headquarters",
+          "claim": "Lists its address in Bengaluru.",
+          "source_url": "https://ninjacart.com/about-us/",
+          "excerpt": "New Horizion College Bus stop, Service road, Chandana, Kadubeesanahalli , Bengaluru, 560103"
+        }
+      ],
+      "founders": []
+    },
+    {
+      "slug": "dehaat",
+      "name": "DeHaat",
+      "legal_name": null,
+      "website": "https://agrevolution.in/",
+      "domain": "agrevolution.in",
+      "industry": "Agritech",
+      "tags": [
+        "farmers",
+        "agri inputs",
+        "market access"
+      ],
+      "stage": null,
+      "hq_city": null,
+      "founded_year": null,
+      "size_band": null,
+      "description": "Agritech company building AI-enabled technology for farm supply chains and production, operating in 12 Indian states.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "Builds AI-enabled technology for farm supply chains and production efficiency.",
+          "source_url": "https://agrevolution.in/company",
+          "excerpt": "We are building AI-enabled technologies to revolutionize supply chain & production efficiency in the farming sector."
+        },
+        {
+          "field": "other",
+          "claim": "Operates in 12 Indian states.",
+          "source_url": "https://agrevolution.in/company",
+          "excerpt": "Currently, we are operating in 12 Indian agrarian states"
+        }
+      ],
+      "founders": []
+    },
+    {
+      "slug": "agrostar",
+      "name": "AgroStar",
+      "legal_name": null,
+      "website": "https://corporate.agrostar.in/",
+      "domain": "agrostar.in",
+      "industry": "Agritech",
+      "tags": [
+        "farm advisory",
+        "agri inputs",
+        "omnichannel retail"
+      ],
+      "stage": null,
+      "hq_city": "Pune",
+      "founded_year": null,
+      "size_band": null,
+      "description": "Agritech company offering farm advisory, agri inputs and market access to farmers, with its head office in Pune.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "Describes itself as an agritech company building a connected ecosystem for farmers.",
+          "source_url": "https://corporate.agrostar.in/",
+          "excerpt": "AgroStar is one of India’s leading agri-tech companies, building a connected ecosystem"
+        },
+        {
+          "field": "headquarters",
+          "claim": "Lists its office at Nyati Tech Park, Pune.",
+          "source_url": "https://corporate.agrostar.in/",
+          "excerpt": "Office Nos. 001 - 004, Ground Floor, Nyati Tech Park, Wadgaon Sheri, Pune - 411014, Maharashtra, India."
+        }
+      ],
+      "founders": []
+    },
+    {
+      "slug": "postman",
+      "name": "Postman",
+      "legal_name": null,
+      "website": "https://www.postman.com/",
+      "domain": "postman.com",
+      "industry": "Developer Tools",
+      "tags": [
+        "APIs",
+        "developer platform",
+        "testing"
+      ],
+      "stage": "series_c_plus",
+      "hq_city": "San Francisco",
+      "founded_year": 2012,
+      "size_band": null,
+      "description": "API platform for building and using APIs. Started in Bengaluru in 2012; now headquartered in San Francisco with an office in Bengaluru.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "An API platform for building and using APIs.",
+          "source_url": "https://www.postman.com/company/about-postman/",
+          "excerpt": "Postman is an API platform for building and using APIs."
+        },
+        {
+          "field": "founded_year",
+          "claim": "Started in 2012 in Bangalore as a side project of Abhinav Asthana.",
+          "source_url": "https://en.wikipedia.org/wiki/Postman,_Inc.",
+          "excerpt": "Postman started in 2012 in Bangalore as a side project of software engineer Abhinav Asthana"
+        },
+        {
+          "field": "headquarters",
+          "claim": "Headquartered in San Francisco, with offices in Tokyo and Bengaluru (where it was founded).",
+          "source_url": "https://en.wikipedia.org/wiki/Postman,_Inc.",
+          "excerpt": "The company is headquartered in San Francisco and maintains additional offices in Tokyo and Bengaluru"
+        },
+        {
+          "field": "funding_stage",
+          "claim": "Raised a $225 million Series D in August 2021.",
+          "source_url": "https://en.wikipedia.org/wiki/Postman,_Inc.",
+          "excerpt": "In August 2021, Postman raised a $225 million Series D round at a $5.6 billion valuation"
+        }
+      ],
+      "founders": [
+        {
+          "full_name": "Abhinav Asthana",
+          "designation": "CEO & Co-founder",
+          "linkedin": null,
+          "website": null,
+          "evidence": [
+            {
+              "field": "designation",
+              "claim": "CEO and co-founder of Postman.",
+              "source_url": "https://www.postman.com/company/about-postman/",
+              "excerpt": "Abhinav Asthana, Postman's CEO and co-founder, set out to create a tool"
+            },
+            {
+              "field": "founded",
+              "claim": "Started Postman in 2012 in Bangalore as a side project.",
+              "source_url": "https://en.wikipedia.org/wiki/Postman,_Inc.",
+              "excerpt": "Postman started in 2012 in Bangalore as a side project of software engineer Abhinav Asthana"
+            },
+            {
+              "field": "prior_work",
+              "claim": "Was a software engineer at Yahoo Bangalore, wanting to simplify API testing.",
+              "source_url": "https://en.wikipedia.org/wiki/Postman,_Inc.",
+              "excerpt": "software engineer Abhinav Asthana, who wanted to simplify API testing while working at Yahoo Bangalore"
+            }
+          ],
+          "contact": {
+            "public_email": null,
+            "email_source_url": null,
+            "sources_checked": [
+              "https://www.postman.com/company/about-postman/",
+              "https://www.postman.com/",
+              "https://en.wikipedia.org/wiki/Postman,_Inc."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "browserstack",
+      "name": "BrowserStack",
+      "legal_name": null,
+      "website": "https://www.browserstack.com/",
+      "domain": "browserstack.com",
+      "industry": "Developer Tools",
+      "tags": [
+        "software testing",
+        "cloud",
+        "QA"
+      ],
+      "stage": "series_b",
+      "hq_city": "Mumbai",
+      "founded_year": 2011,
+      "size_band": null,
+      "description": "Cloud-based software testing platform, co-founded in 2011 by Ritesh Arora and Nakul Aggarwal and headquartered in Mumbai.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "A cloud-based software testing platform founded in 2011.",
+          "source_url": "https://en.wikipedia.org/wiki/BrowserStack",
+          "excerpt": "BrowserStack is a cloud-based software testing platform founded in 2011."
+        },
+        {
+          "field": "founded_year",
+          "claim": "Co-founded in 2011 by Ritesh Arora and Nakul Aggarwal.",
+          "source_url": "https://en.wikipedia.org/wiki/BrowserStack",
+          "excerpt": "BrowserStack was co-founded in 2011 by Ritesh Arora and Nakul Aggarwal"
+        },
+        {
+          "field": "headquarters",
+          "claim": "Headquartered in Mumbai, with offices in San Francisco, New York and Ireland.",
+          "source_url": "https://en.wikipedia.org/wiki/BrowserStack",
+          "excerpt": "The company is headquartered in Mumbai, with additional offices in San Francisco, New York, and Ireland"
+        },
+        {
+          "field": "funding_stage",
+          "claim": "Raised a $200 million Series B in June 2021.",
+          "source_url": "https://en.wikipedia.org/wiki/BrowserStack",
+          "excerpt": "A $200 million Series B funding round in June 2021, led by BOND"
+        }
+      ],
+      "founders": []
+    },
+    {
+      "slug": "sarvam-ai",
+      "name": "Sarvam AI",
+      "legal_name": null,
+      "website": "https://www.sarvam.ai/",
+      "domain": "sarvam.ai",
+      "industry": "Artificial Intelligence",
+      "tags": [
+        "LLMs",
+        "Indian languages",
+        "voice AI"
+      ],
+      "stage": "series_b",
+      "hq_city": "Bengaluru",
+      "founded_year": 2023,
+      "size_band": null,
+      "description": "AI company developing large language models and multimodal systems with a focus on Indian languages, headquartered in Bengaluru.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "Develops large language models such as Indus and multimodal AI systems.",
+          "source_url": "https://en.wikipedia.org/wiki/Sarvam_AI",
+          "excerpt": "Founded in 2023, the company develops large language models (LLMs) such as Indus and multimodal AI systems"
+        },
+        {
+          "field": "founded_year",
+          "claim": "Founded in August 2023 by Vivek Raghavan and Pratyush Kumar.",
+          "source_url": "https://sarvam.ai/about-us",
+          "excerpt": "Sarvam was founded by Dr. Vivek Raghavan and Dr. Pratyush Kumar in August 2023."
+        },
+        {
+          "field": "headquarters",
+          "claim": "Headquartered in Bengaluru.",
+          "source_url": "https://en.wikipedia.org/wiki/Sarvam_AI",
+          "excerpt": "is an Indian artificial intelligence company headquartered in Bengaluru, Karnataka"
+        },
+        {
+          "field": "funding_stage",
+          "claim": "Raised $234 million in a Series B in June 2026 at a $1.5 billion valuation.",
+          "source_url": "https://en.wikipedia.org/wiki/Sarvam_AI",
+          "excerpt": "In June 2026, Sarvam AI became a unicorn after raising $234 million in its Series B round at a valuation of $1.5 billion."
+        }
+      ],
+      "founders": []
+    },
+    {
+      "slug": "krutrim",
+      "name": "Krutrim",
+      "legal_name": "Krutrim SI Designs Private Limited",
+      "website": "https://olakrutrim.com/",
+      "domain": "olakrutrim.com",
+      "industry": "Artificial Intelligence",
+      "tags": [
+        "AI cloud",
+        "GPU compute",
+        "LLMs"
+      ],
+      "stage": null,
+      "hq_city": null,
+      "founded_year": null,
+      "size_band": null,
+      "description": "AI company founded by Bhavish Aggarwal, offering Krutrim Cloud for deploying AI workloads.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "Offers Krutrim Cloud, a developer platform for deploying AI workloads.",
+          "source_url": "https://olakrutrim.com/",
+          "excerpt": "Start deploying AI workloads in minutes with Krutrim Cloud's developer-first platform."
+        },
+        {
+          "field": "legal_name",
+          "claim": "Legal entity is Krutrim SI Designs Private Limited.",
+          "source_url": "https://olakrutrim.com/",
+          "excerpt": "Krutrim SI Designs Private Limited. All Rights Reserved."
+        },
+        {
+          "field": "founders",
+          "claim": "Founded by Bhavish Aggarwal as a large language model AI company.",
+          "source_url": "https://en.wikipedia.org/wiki/Bhavish_Aggarwal",
+          "excerpt": "founder of Ola Krutrim, a large language model artificial intelligence (AI) company"
+        }
+      ],
+      "founders": [
+        {
+          "full_name": "Bhavish Aggarwal",
+          "designation": "Founder",
+          "linkedin": null,
+          "website": null,
+          "evidence": [
+            {
+              "field": "designation",
+              "claim": "Founder of Ola Krutrim, a large language model AI company.",
+              "source_url": "https://en.wikipedia.org/wiki/Bhavish_Aggarwal",
+              "excerpt": "founder of Ola Krutrim, a large language model artificial intelligence (AI) company"
+            },
+            {
+              "field": "other",
+              "claim": "Also co-founder and CEO of Ola Consumer and founder of Ola Electric.",
+              "source_url": "https://en.wikipedia.org/wiki/Bhavish_Aggarwal",
+              "excerpt": "He is the co-founder and CEO of Ola Consumer, founder of Ola Electric"
+            },
+            {
+              "field": "founded",
+              "claim": "Co-founded Ola Cabs with Ankit Bhati in Bengaluru in January 2011.",
+              "source_url": "https://en.wikipedia.org/wiki/Bhavish_Aggarwal",
+              "excerpt": "In January 2011 he co-founded Ola Cabs with Ankit Bhati in Bengaluru."
+            },
+            {
+              "field": "education",
+              "claim": "Completed a bachelor's degree in computer engineering at IIT Bombay in 2008.",
+              "source_url": "https://en.wikipedia.org/wiki/Bhavish_Aggarwal",
+              "excerpt": "He completed a bachelor's degree in computer engineering at Indian Institute of Technology Bombay in 2008."
+            },
+            {
+              "field": "prior_work",
+              "claim": "Started his career at Microsoft Research India as a research intern, later an assistant researcher.",
+              "source_url": "https://en.wikipedia.org/wiki/Bhavish_Aggarwal",
+              "excerpt": "He started his career with Microsoft Research India as a research intern and later got reinstated as an assistant researcher."
+            }
+          ],
+          "contact": {
+            "public_email": null,
+            "email_source_url": null,
+            "sources_checked": [
+              "https://en.wikipedia.org/wiki/Bhavish_Aggarwal",
+              "https://olakrutrim.com/"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "haptik",
+      "name": "Haptik",
+      "legal_name": null,
+      "website": "https://www.haptik.ai/",
+      "domain": "haptik.ai",
+      "industry": "Artificial Intelligence",
+      "tags": [
+        "conversational AI",
+        "customer experience",
+        "Reliance"
+      ],
+      "stage": null,
+      "hq_city": null,
+      "founded_year": 2013,
+      "size_band": null,
+      "description": "Conversational AI company building customer-experience agents for enterprises. Founded in 2013 and acquired by Reliance Industries in 2019.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "Builds conversational AI agents for customer experience.",
+          "source_url": "https://haptik.ai/",
+          "excerpt": "Conversational AI agents that understand, interact, and enhance customer experiences"
+        },
+        {
+          "field": "founded_year",
+          "claim": "Founded by Aakrit Vaish and Swapan Rajdev in August 2013.",
+          "source_url": "https://en.wikipedia.org/wiki/Haptik",
+          "excerpt": "Haptik was founded by Aakrit Vaish and Swapan Rajdev, in August 2013."
+        },
+        {
+          "field": "other",
+          "claim": "Acquired by Reliance Industries in 2019.",
+          "source_url": "https://en.wikipedia.org/wiki/Haptik",
+          "excerpt": "founded in August 2013, and acquired by Reliance Industries in 2019."
+        }
+      ],
+      "founders": []
+    },
+    {
+      "slug": "whatfix",
+      "name": "Whatfix",
+      "legal_name": null,
+      "website": "https://whatfix.com/",
+      "domain": "whatfix.com",
+      "industry": "B2B SaaS",
+      "tags": [
+        "digital adoption",
+        "enterprise software",
+        "analytics"
+      ],
+      "stage": "series_c_plus",
+      "hq_city": "Bengaluru",
+      "founded_year": 2014,
+      "size_band": null,
+      "description": "Enterprise digital adoption platform that helps organisations and users get more from their software. Headquartered in San Jose and Bengaluru.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "A data-driven enterprise digital adoption platform.",
+          "source_url": "https://whatfix.com/about-us/",
+          "excerpt": "Whatfix is a data-driven enterprise digital adoption platform (DAP) that enables organizations and users"
+        },
+        {
+          "field": "headquarters",
+          "claim": "Headquartered in San Jose, California and Bengaluru.",
+          "source_url": "https://en.wikipedia.org/wiki/Whatfix",
+          "excerpt": "The company is headquartered in San Jose, California, United States and Bengaluru, Karnataka, India."
+        },
+        {
+          "field": "founded_year",
+          "claim": "Its company timeline marks 2014 as its beginning.",
+          "source_url": "https://whatfix.com/about-us/",
+          "excerpt": "2014 | Our Beginning"
+        },
+        {
+          "field": "founders",
+          "claim": "Co-founded by Khadim Batti and Vara Kumar.",
+          "source_url": "https://en.wikipedia.org/wiki/Whatfix",
+          "excerpt": "Whatfix was co-founded by Khadim Batti and Vara Kumar"
+        },
+        {
+          "field": "funding_stage",
+          "claim": "Raised $125 million in a Series E in September 2024.",
+          "source_url": "https://en.wikipedia.org/wiki/Whatfix",
+          "excerpt": "In September 2024, Whatfix secured $125 million in its Series E round of funding"
+        }
+      ],
+      "founders": []
+    },
+    {
+      "slug": "swiggy",
+      "name": "Swiggy",
+      "legal_name": null,
+      "website": "https://www.swiggy.com/",
+      "domain": "swiggy.com",
+      "industry": "Consumer",
+      "tags": [
+        "food delivery",
+        "quick commerce",
+        "Instamart"
+      ],
+      "stage": "public",
+      "hq_city": "Bengaluru",
+      "founded_year": 2014,
+      "size_band": null,
+      "description": "Online food ordering and delivery company headquartered in Bengaluru that also runs the Instamart quick-commerce service.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "An online food ordering and delivery company headquartered in Bengaluru.",
+          "source_url": "https://en.wikipedia.org/wiki/Swiggy",
+          "excerpt": "Swiggy is an Indian online food ordering and delivery company, headquartered in Bengaluru."
+        },
+        {
+          "field": "headquarters",
+          "claim": "Headquartered in Bengaluru.",
+          "source_url": "https://en.wikipedia.org/wiki/Swiggy",
+          "excerpt": "Swiggy is an Indian online food ordering and delivery company, headquartered in Bengaluru."
+        },
+        {
+          "field": "founded_year",
+          "claim": "Launched in August 2014.",
+          "source_url": "https://en.wikipedia.org/wiki/Swiggy",
+          "excerpt": "Majety and Reddy approached Rahul Jaimini, formerly with Myntra, and launched Swiggy in August 2014."
+        },
+        {
+          "field": "listing_status",
+          "claim": "Launched its IPO in November 2024.",
+          "source_url": "https://en.wikipedia.org/wiki/Swiggy",
+          "excerpt": "Swiggy launched its initial public offering (IPO) in November 2024"
+        },
+        {
+          "field": "website",
+          "claim": "Wikipedia lists swiggy.com as the official website.",
+          "source_url": "https://en.wikipedia.org/wiki/Swiggy",
+          "excerpt": "swiggy.com"
+        }
+      ],
+      "founders": [
+        {
+          "full_name": "Sriharsha Majety",
+          "designation": "Co-founder",
+          "linkedin": null,
+          "website": null,
+          "evidence": [
+            {
+              "field": "founded",
+              "claim": "Launched Swiggy in August 2014 with Nandan Reddy and Rahul Jaimini.",
+              "source_url": "https://en.wikipedia.org/wiki/Swiggy",
+              "excerpt": "Majety and Reddy approached Rahul Jaimini, formerly with Myntra, and launched Swiggy in August 2014."
+            },
+            {
+              "field": "prior_work",
+              "claim": "Designed the e-commerce website Bundl with Nandan Reddy in 2013.",
+              "source_url": "https://en.wikipedia.org/wiki/Swiggy",
+              "excerpt": "In 2013, Sriharsha Majety and Nandan Reddy designed an e-commerce website called Bundl"
+            }
+          ],
+          "contact": {
+            "public_email": null,
+            "email_source_url": null,
+            "sources_checked": [
+              "https://en.wikipedia.org/wiki/Swiggy"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "zepto",
+      "name": "Zepto",
+      "legal_name": null,
+      "website": "https://www.zepto.com/",
+      "domain": "zepto.com",
+      "industry": "Consumer",
+      "tags": [
+        "quick commerce",
+        "groceries",
+        "dark stores"
+      ],
+      "stage": "series_c_plus",
+      "hq_city": "Bengaluru",
+      "founded_year": 2021,
+      "size_band": null,
+      "description": "Quick-commerce company headquartered in Bengaluru, founded in July 2021 by Aadit Palicha and Kaivalya Vohra.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "A quick-commerce company headquartered in Bengaluru.",
+          "source_url": "https://en.wikipedia.org/wiki/Zepto_(company)",
+          "excerpt": "Zepto is an Indian quick-commerce company headquartered in Bengaluru."
+        },
+        {
+          "field": "headquarters",
+          "claim": "Moved its headquarters from Mumbai to Bengaluru in 2024.",
+          "source_url": "https://en.wikipedia.org/wiki/Zepto_(company)",
+          "excerpt": "In 2024, Zepto moved its headquarters from Mumbai to Bengaluru."
+        },
+        {
+          "field": "founded_year",
+          "claim": "Founded in July 2021 by Aadit Palicha and Kaivalya Vohra.",
+          "source_url": "https://en.wikipedia.org/wiki/Zepto_(company)",
+          "excerpt": "It was founded in July 2021 by Aadit Palicha and Kaivalya Vohra."
+        },
+        {
+          "field": "funding_stage",
+          "claim": "Raised $665 million in a Series F in June 2024.",
+          "source_url": "https://en.wikipedia.org/wiki/Zepto_(company)",
+          "excerpt": "In June 2024, Zepto raised $665 million funding at $3.6 billion valuation as part of its Series F round"
+        },
+        {
+          "field": "other",
+          "claim": "Deferred its IPO plans in August 2026.",
+          "source_url": "https://en.wikipedia.org/wiki/Zepto_(company)",
+          "excerpt": "In August 2026, Zepto deferred its IPO plans"
+        },
+        {
+          "field": "website",
+          "claim": "Wikipedia lists zepto.com as the official website.",
+          "source_url": "https://en.wikipedia.org/wiki/Zepto_(company)",
+          "excerpt": "zepto.com"
+        }
+      ],
+      "founders": [
+        {
+          "full_name": "Aadit Palicha",
+          "designation": "Co-founder",
+          "linkedin": null,
+          "website": null,
+          "evidence": [
+            {
+              "field": "designation",
+              "claim": "Co-founder of Zepto.",
+              "source_url": "https://en.wikipedia.org/wiki/Zepto_(company)",
+              "excerpt": "Aadit Palicha, the co-founder of the company responded that only speeds of less than 15 km/h are necessary"
+            },
+            {
+              "field": "founded",
+              "claim": "Co-founded Zepto in July 2021 with Kaivalya Vohra.",
+              "source_url": "https://en.wikipedia.org/wiki/Zepto_(company)",
+              "excerpt": "It was founded in July 2021 by Aadit Palicha and Kaivalya Vohra."
+            },
+            {
+              "field": "prior_work",
+              "claim": "Started KiranaKart with Kaivalya Vohra in 2020, when both were 17.",
+              "source_url": "https://en.wikipedia.org/wiki/Zepto_(company)",
+              "excerpt": "Aadit Palicha started KiranaKart with Kaivalya Vohra in 2020 when they were 17 years old."
+            },
+            {
+              "field": "education",
+              "claim": "Skipped college to start Zepto.",
+              "source_url": "https://en.wikipedia.org/wiki/Zepto_(company)",
+              "excerpt": "Palicha and Vohra skipped college to start Zepto, instead raising capital from Contrary"
+            }
+          ],
+          "contact": {
+            "public_email": null,
+            "email_source_url": null,
+            "sources_checked": [
+              "https://en.wikipedia.org/wiki/Zepto_(company)"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "meesho",
+      "name": "Meesho",
+      "legal_name": null,
+      "website": "https://www.meesho.com/",
+      "domain": "meesho.com",
+      "industry": "Consumer",
+      "tags": [
+        "e-commerce",
+        "marketplace",
+        "fashion"
+      ],
+      "stage": "public",
+      "hq_city": "Bengaluru",
+      "founded_year": 2015,
+      "size_band": null,
+      "description": "Online marketplace for fashion, home and kitchen and other everyday categories, headquartered in Bengaluru and public since December 2025.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "An online marketplace in categories such as fashion and home and kitchen.",
+          "source_url": "https://en.wikipedia.org/wiki/Meesho",
+          "excerpt": "Meesho is an online marketplace in categories such as fashion, home and kitchen"
+        },
+        {
+          "field": "headquarters",
+          "claim": "An Indian e-commerce company headquartered in Bengaluru.",
+          "source_url": "https://en.wikipedia.org/wiki/Meesho",
+          "excerpt": "is an Indian e-commerce company, headquartered in Bengaluru."
+        },
+        {
+          "field": "founded_year",
+          "claim": "Founded by Vidit Aatrey and Sanjeev Barnwal in December 2015.",
+          "source_url": "https://en.wikipedia.org/wiki/Meesho",
+          "excerpt": "Founded by Vidit Aatrey and Sanjeev Barnwal in December 2015"
+        },
+        {
+          "field": "listing_status",
+          "claim": "Went public through an IPO in December 2025, raising $603 million.",
+          "source_url": "https://en.wikipedia.org/wiki/Meesho",
+          "excerpt": "Meesho went public through an initial public offering in December 2025, raising $603 million."
+        },
+        {
+          "field": "website",
+          "claim": "Wikipedia lists meesho.com as the official website.",
+          "source_url": "https://en.wikipedia.org/wiki/Meesho",
+          "excerpt": "meesho.com"
+        }
+      ],
+      "founders": [
+        {
+          "full_name": "Vidit Aatrey",
+          "designation": "Co-founder",
+          "linkedin": null,
+          "website": null,
+          "evidence": [
+            {
+              "field": "founded",
+              "claim": "Co-founded Meesho with Sanjeev Barnwal in December 2015.",
+              "source_url": "https://en.wikipedia.org/wiki/Meesho",
+              "excerpt": "Founded by Vidit Aatrey and Sanjeev Barnwal in December 2015"
+            },
+            {
+              "field": "education",
+              "claim": "A graduate of IIT Delhi.",
+              "source_url": "https://en.wikipedia.org/wiki/Meesho",
+              "excerpt": "was established by IIT Delhi graduates Vidit Aatrey and Sanjeev Barnwal in December, 2015"
+            }
+          ],
+          "contact": {
+            "public_email": null,
+            "email_source_url": null,
+            "sources_checked": [
+              "https://en.wikipedia.org/wiki/Meesho"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "urban-company",
+      "name": "Urban Company",
+      "legal_name": "Urban Company Limited",
+      "website": "https://www.urbancompany.com/",
+      "domain": "urbancompany.com",
+      "industry": "Consumer",
+      "tags": [
+        "home services",
+        "beauty",
+        "marketplace"
+      ],
+      "stage": "public",
+      "hq_city": "Delhi NCR",
+      "founded_year": 2014,
+      "size_band": null,
+      "description": "Online platform for booking home and personal services, headquartered in Gurgaon. Formerly UrbanClap; listed on NSE and BSE since September 2025.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "Operates an online platform for booking home and personal services; formerly UrbanClap.",
+          "source_url": "https://en.wikipedia.org/wiki/Urban_Company",
+          "excerpt": "Urban Company Limited, formerly known as UrbanClap, is an Indian multinational company that operates an online platform for booking home and personal services"
+        },
+        {
+          "field": "legal_name",
+          "claim": "Legal name is Urban Company Limited.",
+          "source_url": "https://en.wikipedia.org/wiki/Urban_Company",
+          "excerpt": "Urban Company Limited, formerly known as UrbanClap, is an Indian multinational company"
+        },
+        {
+          "field": "founded_year",
+          "claim": "Founded in 2014 by Abhiraj Singh Bhal, Varun Khaitan and Raghav Chandra; headquartered in Gurgaon.",
+          "source_url": "https://en.wikipedia.org/wiki/Urban_Company",
+          "excerpt": "The company was founded in 2014 by Abhiraj Singh Bhal, Varun Khaitan, and Raghav Chandra and is headquartered in Gurgaon, Haryana"
+        },
+        {
+          "field": "headquarters",
+          "claim": "Headquartered in Gurgaon, Haryana.",
+          "source_url": "https://en.wikipedia.org/wiki/Urban_Company",
+          "excerpt": "The company was founded in 2014 by Abhiraj Singh Bhal, Varun Khaitan, and Raghav Chandra and is headquartered in Gurgaon, Haryana"
+        },
+        {
+          "field": "listing_status",
+          "claim": "Listed on the NSE and BSE after its IPO on 17 September 2025.",
+          "source_url": "https://en.wikipedia.org/wiki/Urban_Company",
+          "excerpt": "On 17 September 2025, Urban Company was listed on the NSE and BSE after an initial public offering (IPO)"
+        }
+      ],
+      "founders": [
+        {
+          "full_name": "Abhiraj Singh Bhal",
+          "designation": "Co-founder",
+          "linkedin": null,
+          "website": null,
+          "evidence": [
+            {
+              "field": "founded",
+              "claim": "Co-founded Urban Company (then UrbanClap) in 2014 with Varun Khaitan and Raghav Chandra.",
+              "source_url": "https://en.wikipedia.org/wiki/Urban_Company",
+              "excerpt": "The company was founded in 2014 by Abhiraj Singh Bhal, Varun Khaitan, and Raghav Chandra"
+            }
+          ],
+          "contact": {
+            "public_email": null,
+            "email_source_url": null,
+            "sources_checked": [
+              "https://www.urbancompany.com/",
+              "https://en.wikipedia.org/wiki/Urban_Company"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "rapido",
+      "name": "Rapido",
+      "legal_name": null,
+      "website": "https://rapido.bike/",
+      "domain": "rapido.bike",
+      "industry": "Consumer",
+      "tags": [
+        "ride hailing",
+        "bike taxi",
+        "mobility"
+      ],
+      "stage": "series_c_plus",
+      "hq_city": "Bengaluru",
+      "founded_year": 2015,
+      "size_band": null,
+      "description": "Ride-hailing service, mainly a bike taxi aggregator, founded in 2015 and based in Bengaluru.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "A ride-hailing service that mainly operates as a bike taxi aggregator.",
+          "source_url": "https://en.wikipedia.org/wiki/Rapido_(company)",
+          "excerpt": "Rapido is an Indian ride-hailing service, which primarily operates as a bike taxi aggregator"
+        },
+        {
+          "field": "founded_year",
+          "claim": "Founded in 2015 as theKarrier.",
+          "source_url": "https://en.wikipedia.org/wiki/Rapido_(company)",
+          "excerpt": "The company was founded in 2015 as theKarrier by two IIT alumni and a PESU alumnus"
+        },
+        {
+          "field": "headquarters",
+          "claim": "Based in Bengaluru.",
+          "source_url": "https://en.wikipedia.org/wiki/Rapido_(company)",
+          "excerpt": "Founded in 2015, the company is based in Bengaluru and operates in over 100 cities as of 2022"
+        },
+        {
+          "field": "funding_stage",
+          "claim": "Raised $200 million in its Series E at a $1.1 billion valuation.",
+          "source_url": "https://en.wikipedia.org/wiki/Rapido_(company)",
+          "excerpt": "after raising $200 million in its Series E round at a $1.1 billion valuation"
+        },
+        {
+          "field": "founders",
+          "claim": "Founders named as Aravind Sanka, Pavan Guntupalli and SR Rishikesh.",
+          "source_url": "https://en.wikipedia.org/wiki/Rapido_(company)",
+          "excerpt": "Aravind Sanka, Pavan Guntupalli, and SR Rishikesh respectively"
+        }
+      ],
+      "founders": []
+    },
+    {
+      "slug": "udaan",
+      "name": "udaan",
+      "legal_name": null,
+      "website": "https://udaan.com/",
+      "domain": "udaan.com",
+      "industry": "Retail Tech",
+      "tags": [
+        "B2B e-commerce",
+        "kirana",
+        "FMCG"
+      ],
+      "stage": null,
+      "hq_city": "Bengaluru",
+      "founded_year": 2016,
+      "size_band": null,
+      "description": "B2B e-commerce platform for small businesses across FMCG, staples, produce and pharma, founded in 2016 and headquartered in Bengaluru.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "Describes itself as India's largest eB2B platform across FMCG, staples, fruits and vegetables, and pharma.",
+          "source_url": "https://udaan.com/about-us",
+          "excerpt": "As India's largest eB2B platform with about 70% market share in India, udaan operates across diverse categories including FMCG, Staples, Fruits & Vegetables, and Pharma"
+        },
+        {
+          "field": "founded_year",
+          "claim": "Founded in 2016 by Amod Malviya, Sujeet Kumar and Vaibhav Gupta.",
+          "source_url": "https://udaan.com/about-us",
+          "excerpt": "udaan was founded in 2016 by Amod Malviya, Sujeet Kumar, and Vaibhav Gupta"
+        },
+        {
+          "field": "headquarters",
+          "claim": "Headquartered in Bengaluru, with offices across Indian metros.",
+          "source_url": "https://udaan.com/about-us",
+          "excerpt": "udaan is headquartered in Bengaluru with offices in all metros and major cities across India"
+        }
+      ],
+      "founders": []
+    },
+    {
+      "slug": "dukaan",
+      "name": "Dukaan",
+      "legal_name": null,
+      "website": "https://mydukaan.io/",
+      "domain": "mydukaan.io",
+      "industry": "Retail Tech",
+      "tags": [
+        "online stores",
+        "SaaS",
+        "merchants"
+      ],
+      "stage": null,
+      "hq_city": null,
+      "founded_year": null,
+      "size_band": null,
+      "description": "Online store builder for merchants, covering the storefront, orders and growth tools in one seller dashboard.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "Lets sellers build a storefront and manage orders from one dashboard.",
+          "source_url": "https://mydukaan.io/",
+          "excerpt": "Build your storefront, manage orders and grow your business from one seller dashboard"
+        },
+        {
+          "field": "other",
+          "claim": "Raised $11 million to help Indian merchants set up online stores (press item on its About page).",
+          "source_url": "https://mydukaan.io/about",
+          "excerpt": "Dukaan raises $11 million to help merchants in India set up online stores"
+        }
+      ],
+      "founders": []
+    },
+    {
+      "slug": "delhivery",
+      "name": "Delhivery",
+      "legal_name": null,
+      "website": "https://www.delhivery.com/",
+      "domain": "delhivery.com",
+      "industry": "Logistics",
+      "tags": [
+        "parcel delivery",
+        "supply chain",
+        "freight"
+      ],
+      "stage": "public",
+      "hq_city": "Delhi NCR",
+      "founded_year": 2011,
+      "size_band": null,
+      "description": "Logistics and supply chain company based in Gurgaon, founded in 2011 and listed on the BSE and NSE.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "A logistics and supply chain company based in Gurgaon.",
+          "source_url": "https://en.wikipedia.org/wiki/Delhivery",
+          "excerpt": "Delhivery is an Indian logistics and supply chain company, based in Gurgaon"
+        },
+        {
+          "field": "headquarters",
+          "claim": "Based in Gurgaon.",
+          "source_url": "https://en.wikipedia.org/wiki/Delhivery",
+          "excerpt": "Delhivery is an Indian logistics and supply chain company, based in Gurgaon"
+        },
+        {
+          "field": "founded_year",
+          "claim": "Founded in 2011 by Sahil Barua, Mohit Tandon, Bhavesh Manglani, Suraj Saharan and Kapil Bharati.",
+          "source_url": "https://en.wikipedia.org/wiki/Delhivery",
+          "excerpt": "It was founded in 2011 by Sahil Barua, Mohit Tandon, Bhavesh Manglani, Suraj Saharan, and Kapil Bharati"
+        },
+        {
+          "field": "listing_status",
+          "claim": "Listed on the BSE and the NSE.",
+          "source_url": "https://en.wikipedia.org/wiki/Delhivery",
+          "excerpt": "and got listed on the BSE and the NSE"
+        },
+        {
+          "field": "website",
+          "claim": "Wikipedia lists delhivery.com as the official website.",
+          "source_url": "https://en.wikipedia.org/wiki/Delhivery",
+          "excerpt": "delhivery.com"
+        }
+      ],
+      "founders": []
+    },
+    {
+      "slug": "shiprocket",
+      "name": "Shiprocket",
+      "legal_name": null,
+      "website": "https://www.shiprocket.in/",
+      "domain": "shiprocket.in",
+      "industry": "Logistics",
+      "tags": [
+        "e-commerce shipping",
+        "fulfilment",
+        "D2C"
+      ],
+      "stage": null,
+      "hq_city": "Delhi NCR",
+      "founded_year": null,
+      "size_band": null,
+      "description": "E-commerce shipping and fulfilment platform for online sellers, with its corporate office in Gurugram.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "Offers shipping and growth services for e-commerce brands.",
+          "source_url": "https://www.shiprocket.in/",
+          "excerpt": "From shipping to scaling, we grow your eCommerce brand end-to-end"
+        },
+        {
+          "field": "headquarters",
+          "claim": "Corporate office is in Udyog Vihar, Gurugram.",
+          "source_url": "https://www.shiprocket.in/about-us/",
+          "excerpt": "Corporate Office Address: Shiprocket 416, Udyog Vihar III, Sector 20, Gurugram, Haryana 122008"
+        },
+        {
+          "field": "other",
+          "claim": "Says it was valued at around $1.2 billion, becoming India's 106th unicorn.",
+          "source_url": "https://www.shiprocket.in/about-us/",
+          "excerpt": "and gets valued at around $1.2 Bn, becoming the country’s 106th unicorn"
+        }
+      ],
+      "founders": []
+    },
+    {
+      "slug": "porter",
+      "name": "Porter",
+      "legal_name": null,
+      "website": "https://porter.in/",
+      "domain": "porter.in",
+      "industry": "Logistics",
+      "tags": [
+        "intra-city logistics",
+        "goods transport",
+        "packers and movers"
+      ],
+      "stage": "series_c_plus",
+      "hq_city": "Bengaluru",
+      "founded_year": 2014,
+      "size_band": "1000+",
+      "description": "On-demand intra-city logistics company headquartered in Bengaluru, founded in 2014 and operating in 35 Indian cities.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "An on-demand intra-city logistics company headquartered in Bengaluru.",
+          "source_url": "https://en.wikipedia.org/wiki/Porter_(company)",
+          "excerpt": "is an Indian on-demand intra-city logistics company headquartered in Bengaluru, Karnataka"
+        },
+        {
+          "field": "headquarters",
+          "claim": "Headquartered in Bengaluru.",
+          "source_url": "https://en.wikipedia.org/wiki/Porter_(company)",
+          "excerpt": "is an Indian on-demand intra-city logistics company headquartered in Bengaluru, Karnataka"
+        },
+        {
+          "field": "founded_year",
+          "claim": "Founded in 2014 by Pranav Goel, Uttam Digga and Vikas Choudhary.",
+          "source_url": "https://en.wikipedia.org/wiki/Porter_(company)",
+          "excerpt": "Porter was founded in 2014 by Pranav Goel, Uttam Digga, and Vikas Choudhary."
+        },
+        {
+          "field": "funding_stage",
+          "claim": "Reached unicorn status in May 2024 after a $200 million Series F (its homepage quotes an earlier Series E).",
+          "source_url": "https://en.wikipedia.org/wiki/Porter_(company)",
+          "excerpt": "The company achieved Unicorn status in May 2024, after raising $200 million during the Series F round."
+        },
+        {
+          "field": "employees",
+          "claim": "Says it has a 2,600-member team.",
+          "source_url": "https://porter.in/about-us",
+          "excerpt": "Backed by a 2,600-member team, Porter has leveraged technology to drive efficiencies"
+        },
+        {
+          "field": "other",
+          "claim": "Operates in 35 cities across India as of 2026.",
+          "source_url": "https://en.wikipedia.org/wiki/Porter_(company)",
+          "excerpt": "As of 2026, Porter operates in 35 cities across India"
+        }
+      ],
+      "founders": []
+    },
+    {
+      "slug": "ather-energy",
+      "name": "Ather Energy",
+      "legal_name": null,
+      "website": "https://www.atherenergy.com/",
+      "domain": "atherenergy.com",
+      "industry": "Climate & EV",
+      "tags": [
+        "electric scooters",
+        "EV",
+        "manufacturing"
+      ],
+      "stage": "public",
+      "hq_city": "Bengaluru",
+      "founded_year": 2013,
+      "size_band": null,
+      "description": "Electric two-wheeler maker headquartered in Bengaluru, known for the Ather 450 series and Rizta. Listed on NSE and BSE since its May 2025 IPO.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "An electric two-wheeler manufacturer headquartered in Bengaluru.",
+          "source_url": "https://en.wikipedia.org/wiki/Ather_Energy",
+          "excerpt": "Ather Energy is an Indian electric two-wheeler manufacturer headquartered in Bengaluru."
+        },
+        {
+          "field": "headquarters",
+          "claim": "Headquartered in Bengaluru.",
+          "source_url": "https://en.wikipedia.org/wiki/Ather_Energy",
+          "excerpt": "Ather Energy is an Indian electric two-wheeler manufacturer headquartered in Bengaluru."
+        },
+        {
+          "field": "founded_year",
+          "claim": "Founded in 2013 by Tarun Mehta and Swapnil Jain.",
+          "source_url": "https://en.wikipedia.org/wiki/Ather_Energy",
+          "excerpt": "Ather Energy was founded in 2013 by Tarun Mehta and Swapnil Jain."
+        },
+        {
+          "field": "listing_status",
+          "claim": "Opened its IPO in May 2025 and listed on NSE and BSE.",
+          "source_url": "https://en.wikipedia.org/wiki/Ather_Energy",
+          "excerpt": "In May 2025, Ather Energy opened its initial public offering (IPO) and was listed on NSE and BSE."
+        },
+        {
+          "field": "other",
+          "claim": "Makes electric scooters including the Ather 450 series and Ather Rizta.",
+          "source_url": "https://en.wikipedia.org/wiki/Ather_Energy",
+          "excerpt": "It manufactures electric scooters, including the Ather 450 series and Ather Rizta."
+        },
+        {
+          "field": "website",
+          "claim": "Wikipedia lists atherenergy.com as the official website.",
+          "source_url": "https://en.wikipedia.org/wiki/Ather_Energy",
+          "excerpt": "atherenergy.com"
+        }
+      ],
+      "founders": [
+        {
+          "full_name": "Tarun Mehta",
+          "designation": "Co-founder",
+          "linkedin": null,
+          "website": null,
+          "evidence": [
+            {
+              "field": "founded",
+              "claim": "Co-founded Ather Energy in 2013 with Swapnil Jain.",
+              "source_url": "https://en.wikipedia.org/wiki/Ather_Energy",
+              "excerpt": "Ather Energy was founded in 2013 by Tarun Mehta and Swapnil Jain."
+            }
+          ],
+          "contact": {
+            "public_email": null,
+            "email_source_url": null,
+            "sources_checked": [
+              "https://en.wikipedia.org/wiki/Ather_Energy"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "yulu",
+      "name": "Yulu",
+      "legal_name": "Yulu Bikes Pvt. Ltd.",
+      "website": "https://www.yulu.bike/",
+      "domain": "yulu.bike",
+      "industry": "Climate & EV",
+      "tags": [
+        "micromobility",
+        "shared EVs",
+        "last-mile"
+      ],
+      "stage": "series_c_plus",
+      "hq_city": "Bengaluru",
+      "founded_year": 2017,
+      "size_band": null,
+      "description": "Shared low-speed electric two-wheeler service headquartered in Bengaluru, operating about 50,000 dockless EVs.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "Provides shared low-speed electric two-wheeler services.",
+          "source_url": "https://en.wikipedia.org/wiki/Yulu_(transportation_company)",
+          "excerpt": "It provides shared low-speed two-wheeler electric vehicle (EV) services in Bengaluru"
+        },
+        {
+          "field": "headquarters",
+          "claim": "Yulu Bikes Pvt. Ltd. is headquartered in Bengaluru.",
+          "source_url": "https://en.wikipedia.org/wiki/Yulu_(transportation_company)",
+          "excerpt": "Yulu Bikes Pvt. Ltd. (stylized as yulu) is an Indian company headquartered in Bengaluru."
+        },
+        {
+          "field": "legal_name",
+          "claim": "Legal name is Yulu Bikes Pvt. Ltd.",
+          "source_url": "https://en.wikipedia.org/wiki/Yulu_(transportation_company)",
+          "excerpt": "Yulu Bikes Pvt. Ltd. (stylized as yulu) is an Indian company headquartered in Bengaluru."
+        },
+        {
+          "field": "founded_year",
+          "claim": "Founded in 2017 by Amit Gupta, RK Misra and Naveen Dachuri.",
+          "source_url": "https://en.wikipedia.org/wiki/Yulu_(transportation_company)",
+          "excerpt": "Yulu was founded in 2017 by Amit Gupta, RK Misra, and Naveen Dachuri."
+        },
+        {
+          "field": "funding_stage",
+          "claim": "Raised $93 million in a Series C in August 2026.",
+          "source_url": "https://en.wikipedia.org/wiki/Yulu_(transportation_company)",
+          "excerpt": "The company raised $93 million in a Series C round on 12 August 2026."
+        },
+        {
+          "field": "website",
+          "claim": "Wikipedia lists www.yulu.bike as the official website.",
+          "source_url": "https://en.wikipedia.org/wiki/Yulu_(transportation_company)",
+          "excerpt": "yulu.bike"
+        }
+      ],
+      "founders": []
+    },
+    {
+      "slug": "euler-motors",
+      "name": "Euler Motors",
+      "legal_name": null,
+      "website": "https://www.eulermotors.com/",
+      "domain": "eulermotors.com",
+      "industry": "Climate & EV",
+      "tags": [
+        "electric commercial vehicles",
+        "EV",
+        "three-wheelers"
+      ],
+      "stage": null,
+      "hq_city": "Delhi NCR",
+      "founded_year": 2018,
+      "size_band": null,
+      "description": "Delhi-based electric vehicle startup making electric commercial vehicles, founded by Saurav Kumar in 2018.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "Makes electric commercial loading vehicles.",
+          "source_url": "https://www.eulermotors.com/",
+          "excerpt": "Electric Commercial Vehicle: EV Loading Vehicles for Commercial Use"
+        },
+        {
+          "field": "founded_year",
+          "claim": "A Delhi-based EV start-up founded by Saurav Kumar in 2018.",
+          "source_url": "https://en.wikipedia.org/wiki/Euler_Motors",
+          "excerpt": "Euler Motors is an electric vehicle (EV) start-up based in Delhi, and was founded by Saurav Kumar in 2018."
+        },
+        {
+          "field": "headquarters",
+          "claim": "Based in Delhi.",
+          "source_url": "https://en.wikipedia.org/wiki/Euler_Motors",
+          "excerpt": "Euler Motors is an electric vehicle (EV) start-up based in Delhi"
+        }
+      ],
+      "founders": []
+    },
+    {
+      "slug": "skyroot-aerospace",
+      "name": "Skyroot Aerospace",
+      "legal_name": null,
+      "website": "https://skyroot.in/",
+      "domain": "skyroot.in",
+      "industry": "Spacetech",
+      "tags": [
+        "launch vehicles",
+        "space",
+        "Vikram-1"
+      ],
+      "stage": null,
+      "hq_city": "Hyderabad",
+      "founded_year": 2018,
+      "size_band": "1000+",
+      "description": "Private aerospace manufacturer and launch provider headquartered in Hyderabad, building on-demand launch vehicles such as Vikram-1.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "Builds on-demand launch vehicles.",
+          "source_url": "https://skyroot.in/",
+          "excerpt": "We're breaking down barriers to space with on-demand launch vehicles"
+        },
+        {
+          "field": "headquarters",
+          "claim": "A private aerospace manufacturer and launch provider headquartered in Hyderabad.",
+          "source_url": "https://en.wikipedia.org/wiki/Skyroot_Aerospace",
+          "excerpt": "is an Indian private aerospace manufacturer and commercial launch service provider headquartered in Hyderabad"
+        },
+        {
+          "field": "founded_year",
+          "claim": "Founded in 2018 by former ISRO scientists Pawan Kumar Chandana and Naga Bharath Daka.",
+          "source_url": "https://en.wikipedia.org/wiki/Skyroot_Aerospace",
+          "excerpt": "Skyroot Aerospace was founded in 2018 by former ISRO scientists Pawan Kumar Chandana and Naga Bharath Daka."
+        },
+        {
+          "field": "employees",
+          "claim": "Says it has a team of over 1,000 experts.",
+          "source_url": "https://skyroot.in/about-skyroot",
+          "excerpt": "With a team of over 1,000 experts, Skyroot blends"
+        },
+        {
+          "field": "other",
+          "claim": "Raised $27.5 million in a pre-Series C round, announced 30 October 2023.",
+          "source_url": "https://en.wikipedia.org/wiki/Skyroot_Aerospace",
+          "excerpt": "On 30 October 2023, the company announced that it had raised US$27.5 million in a pre-Series C funding round"
+        },
+        {
+          "field": "other",
+          "claim": "Vikram-1 reached orbit on its first flight on 18 July 2026.",
+          "source_url": "https://skyroot.in/about-skyroot",
+          "excerpt": "Vikram-1 lifts off from the First Launch Pad at SDSC-SHAR on 18 July 2026 and reaches orbit on its first flight."
+        }
+      ],
+      "founders": [
+        {
+          "full_name": "Pawan Kumar Chandana",
+          "designation": "Co-founder & CEO",
+          "linkedin": {
+            "url": "https://www.linkedin.com/in/pawan-kumar-chandana-a90b6514/",
+            "linked_from": "https://skyroot.in/about-skyroot"
+          },
+          "website": null,
+          "evidence": [
+            {
+              "field": "designation",
+              "claim": "Named as Skyroot's CEO and CTO in a Wikipedia image caption.",
+              "source_url": "https://en.wikipedia.org/wiki/Skyroot_Aerospace",
+              "excerpt": "Pawan Kumar Chandana (CEO & CTO) and Naga Bharath Daka (COO)"
+            },
+            {
+              "field": "founded",
+              "claim": "Co-founded Skyroot Aerospace in 2018 with Naga Bharath Daka; both are former ISRO scientists.",
+              "source_url": "https://en.wikipedia.org/wiki/Skyroot_Aerospace",
+              "excerpt": "Skyroot Aerospace was founded in 2018 by former ISRO scientists Pawan Kumar Chandana and Naga Bharath Daka."
+            }
+          ],
+          "contact": {
+            "public_email": null,
+            "email_source_url": null,
+            "sources_checked": [
+              "https://skyroot.in/",
+              "https://skyroot.in/about-skyroot"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "pixxel",
+      "name": "Pixxel",
+      "legal_name": null,
+      "website": "https://pixxel.space/",
+      "domain": "pixxel.space",
+      "industry": "Spacetech",
+      "tags": [
+        "hyperspectral imaging",
+        "satellites",
+        "earth observation"
+      ],
+      "stage": "series_c_plus",
+      "hq_city": null,
+      "founded_year": 2019,
+      "size_band": null,
+      "description": "Space technology company building a constellation of hyperspectral imaging satellites, founded in 2019 by BITS Pilani students.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "Builds a constellation of hyperspectral imaging satellites.",
+          "source_url": "https://en.wikipedia.org/wiki/Pixxel",
+          "excerpt": "private space technology company building a constellation of hyperspectral imaging satellites"
+        },
+        {
+          "field": "founded_year",
+          "claim": "Founded in 2019 by Awais Ahmed and Kshitij Khandelwal while studying at BITS Pilani.",
+          "source_url": "https://en.wikipedia.org/wiki/Pixxel",
+          "excerpt": "Pixxel was founded by Awais Ahmed and Kshitij Khandelwal in 2019 while studying at BITS Pilani."
+        },
+        {
+          "field": "funding_stage",
+          "claim": "Raised $100 million in a Series C co-led by Temasek and Seraphim Capital.",
+          "source_url": "https://en.wikipedia.org/wiki/Pixxel",
+          "excerpt": "In September 2026, Pixxel raised $100 million in a Series C funding round co-led by Temasek and Seraphim Capital."
+        },
+        {
+          "field": "other",
+          "claim": "All six Firefly satellites are operational in orbit.",
+          "source_url": "https://pixxel.space/",
+          "excerpt": "With all six satellites operational in orbit, Firefly combines 5-metre spatial resolution"
+        }
+      ],
+      "founders": [
+        {
+          "full_name": "Awais Ahmed",
+          "designation": "Co-founder & CEO",
+          "linkedin": {
+            "url": "https://www.linkedin.com/in/awaisahmedna/",
+            "linked_from": "https://pixxel.space/team"
+          },
+          "website": null,
+          "evidence": [
+            {
+              "field": "designation",
+              "claim": "Referred to as Pixxel's CEO in a cited news headline.",
+              "source_url": "https://en.wikipedia.org/wiki/Pixxel",
+              "excerpt": "Working towards launching six satellites in 2024, 18 by 2025: Pixxel CEO Awais Ahmed"
+            },
+            {
+              "field": "founded",
+              "claim": "Co-founded Pixxel with Kshitij Khandelwal in 2019 while studying at BITS Pilani.",
+              "source_url": "https://en.wikipedia.org/wiki/Pixxel",
+              "excerpt": "Pixxel was founded by Awais Ahmed and Kshitij Khandelwal in 2019 while studying at BITS Pilani."
+            },
+            {
+              "field": "prior_work",
+              "claim": "A founding member and engineering lead of team Hyperloop India.",
+              "source_url": "https://en.wikipedia.org/wiki/Pixxel",
+              "excerpt": "Awais Ahmed was one of the founding members and engineering lead at team Hyperloop India"
+            }
+          ],
+          "contact": {
+            "public_email": null,
+            "email_source_url": null,
+            "sources_checked": [
+              "https://pixxel.space/",
+              "https://pixxel.space/about-us",
+              "https://pixxel.space/team"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "agnikul-cosmos",
+      "name": "AgniKul Cosmos",
+      "legal_name": "AgniKul Cosmos Private Limited",
+      "website": "https://agnikul.in/",
+      "domain": "agnikul.in",
+      "industry": "Spacetech",
+      "tags": [
+        "launch vehicles",
+        "3D-printed engines",
+        "IIT Madras"
+      ],
+      "stage": "series_b",
+      "hq_city": "Chennai",
+      "founded_year": 2017,
+      "size_band": null,
+      "description": "Private aerospace manufacturer and launch provider based at IIT Madras in Chennai, building rockets with fully 3D-printed engines.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "A private aerospace manufacturer and commercial launch service provider.",
+          "source_url": "https://en.wikipedia.org/wiki/Agnikul_Cosmos",
+          "excerpt": "AgniKul Cosmos Private Limited is an Indian private aerospace manufacturer and commercial launch service provider"
+        },
+        {
+          "field": "legal_name",
+          "claim": "Legal name is AgniKul Cosmos Private Limited.",
+          "source_url": "https://en.wikipedia.org/wiki/Agnikul_Cosmos",
+          "excerpt": "AgniKul Cosmos Private Limited is an Indian private aerospace manufacturer and commercial launch service provider"
+        },
+        {
+          "field": "other",
+          "claim": "Its engines are entirely 3D-printed.",
+          "source_url": "https://agnikul.in/",
+          "excerpt": "Our engines are entirely 3D-printed—designed and manufactured layer by layer."
+        },
+        {
+          "field": "founded_year",
+          "claim": "Founded on 1 December 2017.",
+          "source_url": "https://en.wikipedia.org/wiki/Agnikul_Cosmos",
+          "excerpt": "1 December 2017"
+        },
+        {
+          "field": "headquarters",
+          "claim": "Based at the National Centre for Combustion Research and Development, IIT Madras, Chennai.",
+          "source_url": "https://en.wikipedia.org/wiki/Agnikul_Cosmos",
+          "excerpt": "based in National Centre for Combustion Research and Development (NCCRD) of IIT Madras, Chennai"
+        },
+        {
+          "field": "funding_stage",
+          "claim": "Raised $26.7 million in a Series B in October 2023.",
+          "source_url": "https://en.wikipedia.org/wiki/Agnikul_Cosmos",
+          "excerpt": "In October 2023, AgniKul raised $26.7 million in a Series B funding round"
+        },
+        {
+          "field": "founders",
+          "claim": "Founded by Srinath Ravichandran, Moin SPM, Satyanarayanan Chakravarthy and Janardhana Raju.",
+          "source_url": "https://en.wikipedia.org/wiki/Agnikul_Cosmos",
+          "excerpt": "The company was founded by Srinath Ravichandran, Moin SPM, Satyanarayanan Chakravarthy and Janardhana Raju"
+        }
+      ],
+      "founders": []
+    },
+    {
+      "slug": "pocket-fm",
+      "name": "Pocket FM",
+      "legal_name": null,
+      "website": "https://pocketfm.com/",
+      "domain": "pocketfm.com",
+      "industry": "Media & Content",
+      "tags": [
+        "audio series",
+        "audio drama",
+        "creator economy"
+      ],
+      "stage": null,
+      "hq_city": null,
+      "founded_year": null,
+      "size_band": null,
+      "description": "Indian audio entertainment platform with a large catalogue of serialised audio dramas.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "Says it has the world's largest catalogue of audio dramas.",
+          "source_url": "https://pocketfm.com/",
+          "excerpt": "For listeners, Pocket FM is home to the world's largest catalog of audio dramas."
+        },
+        {
+          "field": "other",
+          "claim": "A press headline on its homepage says its revenue run rate doubled to $500M.",
+          "source_url": "https://pocketfm.com/",
+          "excerpt": "India's Pocket FM doubles revenue run rate to $500M as AI powers 93% of audio content."
+        }
+      ],
+      "founders": []
+    },
+    {
+      "slug": "sharechat",
+      "name": "ShareChat",
+      "legal_name": "Mohalla Tech",
+      "website": "https://sharechat.com/",
+      "domain": "sharechat.com",
+      "industry": "Media & Content",
+      "tags": [
+        "social media",
+        "Indian languages",
+        "short video"
+      ],
+      "stage": null,
+      "hq_city": "Bengaluru",
+      "founded_year": 2015,
+      "size_band": null,
+      "description": "Indian social networking platform owned by Bengaluru-based Mohalla Tech, founded in 2015.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "An Indian social networking platform owned by Bangalore-based Mohalla Tech.",
+          "source_url": "https://en.wikipedia.org/wiki/ShareChat",
+          "excerpt": "ShareChat is an Indian social networking service platform, owned by Bangalore-based Mohalla Tech"
+        },
+        {
+          "field": "legal_name",
+          "claim": "Owned by Mohalla Tech.",
+          "source_url": "https://en.wikipedia.org/wiki/ShareChat",
+          "excerpt": "ShareChat is an Indian social networking service platform, owned by Bangalore-based Mohalla Tech"
+        },
+        {
+          "field": "founded_year",
+          "claim": "Founded by Ankush Sachdeva, Bhanu Pratap Singh and Farid Ahsan; incorporated on 8 January 2015.",
+          "source_url": "https://en.wikipedia.org/wiki/ShareChat",
+          "excerpt": "It was founded by Ankush Sachdeva, Bhanu Pratap Singh and Farid Ahsan, and incorporated on 8 January 2015."
+        },
+        {
+          "field": "headquarters",
+          "claim": "Headquartered in Bengaluru.",
+          "source_url": "https://en.wikipedia.org/wiki/ShareChat",
+          "excerpt": "The company is headquartered in Bengaluru, Karnataka, and as of 2020, employed over 2,500 people."
+        },
+        {
+          "field": "other",
+          "claim": "Raised $300 million in May 2022 at a $5 billion valuation.",
+          "source_url": "https://en.wikipedia.org/wiki/ShareChat",
+          "excerpt": "In May 2022, ShareChat raised $300 million from Google, Times Group and Temasek Holdings at a valuation of $5 billion."
+        }
+      ],
+      "founders": []
+    },
+    {
+      "slug": "pratilipi",
+      "name": "Pratilipi",
+      "legal_name": "Nasadiya Technologies Private Limited",
+      "website": "https://pratilipi.com/",
+      "domain": "pratilipi.com",
+      "industry": "Media & Content",
+      "tags": [
+        "self-publishing",
+        "Indian languages",
+        "audiobooks"
+      ],
+      "stage": "series_c_plus",
+      "hq_city": "Bengaluru",
+      "founded_year": 2014,
+      "size_band": null,
+      "description": "Online self-publishing and audiobook platform for stories in Indian languages, headquartered in Bangalore and founded in 2014.",
+      "evidence": [
+        {
+          "field": "what_it_does",
+          "claim": "An online self-publishing and audiobook portal headquartered in Bangalore.",
+          "source_url": "https://en.wikipedia.org/wiki/Pratilipi",
+          "excerpt": "Pratilipi is an Indian online self-publishing and audiobook portal headquartered in Bangalore."
+        },
+        {
+          "field": "headquarters",
+          "claim": "Headquartered in Bangalore.",
+          "source_url": "https://en.wikipedia.org/wiki/Pratilipi",
+          "excerpt": "Pratilipi is an Indian online self-publishing and audiobook portal headquartered in Bangalore."
+        },
+        {
+          "field": "founded_year",
+          "claim": "Founded in 2014.",
+          "source_url": "https://en.wikipedia.org/wiki/Pratilipi",
+          "excerpt": "Founded in 2014, the company allows users to publish and read original works"
+        },
+        {
+          "field": "legal_name",
+          "claim": "Parent company is Nasadiya Technologies Private Limited.",
+          "source_url": "https://en.wikipedia.org/wiki/Pratilipi",
+          "excerpt": "Pratilipi's parent company, Nasadiya Technologies Private Limited was launched in September 2014"
+        },
+        {
+          "field": "funding_stage",
+          "claim": "Raised $48 million in a Series D led by Krafton in July 2021.",
+          "source_url": "https://en.wikipedia.org/wiki/Pratilipi",
+          "excerpt": "In July 2021, in the Series D round, it raised $48mn led by Krafton Inc"
+        }
+      ],
+      "founders": []
+    }
+  ]
+}

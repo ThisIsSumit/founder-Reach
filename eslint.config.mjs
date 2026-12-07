@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Vendored third-party engine, kept byte-identical to upstream.
+    "src/vendor/**",
   ]),
 ]);
 

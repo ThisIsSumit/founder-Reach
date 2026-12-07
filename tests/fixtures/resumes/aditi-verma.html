@@ -1,0 +1,61 @@
+<!doctype html>
+<!-- FICTIONAL sample resume used as a parser test fixture. Not a real person. -->
+<html><head><meta charset="utf-8"><title>Aditi Verma - Resume</title>
+<style>
+  @page { size: A4; margin: 14mm 16mm; }
+  body { font-family: "Times New Roman", serif; font-size: 10.5pt; color: #111; line-height: 1.25; }
+  h1 { text-align: center; font-size: 20pt; margin: 0; letter-spacing: .5px; }
+  .contact { text-align: center; font-size: 9.5pt; margin: 3px 0 8px; }
+  h2 { font-size: 11pt; text-transform: uppercase; border-bottom: 1px solid #000; margin: 10px 0 4px; padding-bottom: 1px; }
+  .row { display: flex; justify-content: space-between; }
+  .row b { font-weight: bold; }
+  ul { margin: 2px 0 6px 18px; padding: 0; }
+  li { margin: 1px 0; }
+  p { margin: 2px 0; }
+</style></head>
+<body>
+  <h1>Aditi Verma</h1>
+  <div class="contact">Bengaluru, Karnataka | +91 98450 12345 | aditi.verma.dev@example.com | linkedin.com/in/aditi-verma-example | github.com/aditiv-example</div>
+
+  <h2>Education</h2>
+  <div class="row"><b>RV College of Engineering, Bengaluru</b><span>2022 – 2026</span></div>
+  <div class="row"><span>B.E. in Computer Science and Engineering</span><span>CGPA: 8.7/10</span></div>
+  <div class="row"><b>Kendriya Vidyalaya, Hebbal</b><span>2020 – 2022</span></div>
+  <div class="row"><span>Class XII (CBSE), PCM</span><span>94.2%</span></div>
+
+  <h2>Experience</h2>
+  <div class="row"><b>Software Engineering Intern, Razorpay</b><span>May 2025 – Jul 2025</span></div>
+  <ul>
+    <li>Built an internal dashboard in React and TypeScript to track failed payment webhooks, cutting triage time for the support team.</li>
+    <li>Wrote PostgreSQL queries and a Node.js worker to retry webhooks with exponential backoff.</li>
+  </ul>
+  <div class="row"><b>Open Source Contributor, Hasura GraphQL Engine</b><span>Jan 2025 – Mar 2025</span></div>
+  <ul>
+    <li>Fixed two documentation bugs and added an example for remote schema joins.</li>
+  </ul>
+
+  <h2>Projects</h2>
+  <div class="row"><b>KisanSeva | Python, FastAPI, scikit-learn</b><span>github.com/aditiv-example/kisanseva</span></div>
+  <ul>
+    <li>Crop price forecasting API for Karnataka mandis using historical Agmarknet data.</li>
+    <li>Served predictions to a Kannada-language Telegram bot used by 40 farmers in a pilot.</li>
+  </ul>
+  <div class="row"><b>DevLog | Next.js, Supabase, Tailwind CSS</b><span></span></div>
+  <ul>
+    <li>Markdown journaling app for developers with full-text search and GitHub login.</li>
+  </ul>
+
+  <h2>Technical Skills</h2>
+  <p><b>Languages:</b> Python, TypeScript, JavaScript, Java, SQL</p>
+  <p><b>Frameworks:</b> React, Next.js, FastAPI, Node.js, Express</p>
+  <p><b>Tools:</b> PostgreSQL, Docker, Git, Linux, AWS EC2</p>
+
+  <h2>Achievements</h2>
+  <ul>
+    <li>Finalist, Smart India Hackathon 2024 (software edition).</li>
+    <li>Ranked in top 5% in CodeChef Starters 112.</li>
+  </ul>
+
+  <h2>Interests</h2>
+  <p>Fintech infrastructure, developer tools, open source, Carnatic music</p>
+</body></html>

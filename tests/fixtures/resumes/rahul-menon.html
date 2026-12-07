@@ -1,0 +1,57 @@
+<!doctype html>
+<!-- FICTIONAL sample resume used as a parser test fixture. Not a real person.
+     Deliberately different layout: sans-serif, left-aligned header, summary,
+     "Company — City" then "Role | dates" experience format, no Interests heading. -->
+<html><head><meta charset="utf-8"><title>Rahul Menon CV</title>
+<style>
+  @page { size: A4; margin: 16mm; }
+  body { font-family: Arial, Helvetica, sans-serif; font-size: 10pt; color: #222; line-height: 1.35; }
+  h1 { font-size: 22pt; margin: 0 0 2px; color: #1d3557; }
+  .sub { font-size: 10pt; margin: 0; }
+  h2 { font-size: 12pt; color: #1d3557; margin: 12px 0 4px; }
+  .co { font-weight: bold; margin-top: 6px; }
+  .meta { font-style: italic; }
+  ul { margin: 2px 0 4px 16px; padding: 0; }
+</style></head>
+<body>
+  <h1>Rahul Menon</h1>
+  <p class="sub">Product-minded backend developer</p>
+  <p class="sub">Kochi, Kerala · rahul.menon.work@example.com · +91-94470-55555</p>
+  <p class="sub">https://rahulmenon.example.dev</p>
+
+  <h2>Summary</h2>
+  <p>Backend developer with one year of experience building Go and Python services for logistics and healthcare products. Interested in early-stage startups.</p>
+
+  <h2>Work Experience</h2>
+  <div class="co">Shiprocket — Delhi NCR (Remote)</div>
+  <div class="meta">Backend Developer | Aug 2024 – Present</div>
+  <ul>
+    <li>Own the rate-card service written in Go; reduced p95 latency from 420ms to 180ms by adding Redis caching.</li>
+    <li>Designed Kafka consumers for courier status events.</li>
+  </ul>
+  <div class="co">Practo — Bengaluru</div>
+  <div class="meta">Engineering Intern | Jan 2024 – Jun 2024</div>
+  <ul>
+    <li>Migrated appointment reminder jobs from cron to Celery with retry logic.</li>
+  </ul>
+
+  <h2>Education</h2>
+  <div class="co">National Institute of Technology Calicut</div>
+  <div class="meta">B.Tech, Electronics and Communication Engineering · 2020 – 2024 · CGPA 8.1</div>
+
+  <h2>Skills</h2>
+  <p>Go • Python • PostgreSQL • Redis • Kafka • Docker • Kubernetes • gRPC • CI/CD</p>
+
+  <h2>Projects</h2>
+  <div class="co">ClinicQ</div>
+  <p>Tech: Django, HTMX, PostgreSQL</p>
+  <ul><li>Queue management web app for small clinics with SMS notifications.</li></ul>
+
+  <h2>Certifications</h2>
+  <ul>
+    <li>AWS Certified Cloud Practitioner (2024)</li>
+  </ul>
+
+  <h2>Hobbies</h2>
+  <p>Long-distance running, Malayalam podcasts, climate tech</p>
+</body></html>
